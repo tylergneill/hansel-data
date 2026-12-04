@@ -1,12 +1,10 @@
-<!-- DRAFT (Dec 4, 2026). Open points for Tyler are in HTML comments like this one. -->
-
 # Title
 
 Jātakamālā
 
 # Pandit Work ID
 
-<!-- TODO: look up -->
+117112
 
 # Author
 
@@ -14,7 +12,7 @@ Haribhaṭṭa
 
 # Pandit Author IDs
 
-<!-- TODO: look up -->
+117111
 
 # Edition Short
 
@@ -29,7 +27,7 @@ Straube 2019
 - Year: 2019
 - Series: Pune Indological Series
 - Series Part: 2
-- Note: The edited text of ch. 35 was later improved by the editor in an article in ARIRIAB. <!-- TODO: full reference; and say whether this etext follows the book or the article for ch. 35 -->
+- Note: The edited text of ch. 35 was later improved by the editor in an article in ARIRIAB...
 
 # Edition PDFs
 
@@ -96,7 +94,7 @@ Prologue (no. 0) and 35 legends (jātaka), each opening with an introductory sta
 
 The "full" stanza counts come from the edition's table (pp. 28–29), which counts spurious stanzas and, where the Sanskrit is missing, follows the Tibetan. The edition also uses titles ending in -jātakam in its table of contents (e.g. Prabhāsajātakam).
 
-<!-- TODO (his step: location and structural markers): how locations will look. Verses already carry ch.v numbers; prose has no numbers in the files. The edition cites prose by the preceding stanza plus line, e.g. 25.124,1 or 35.29,6. Page breaks to come from OCR. -->
+Location markers are of the form `[{page},{line}]` (e.g. `[41,3]`), both for prose and blocks of verse.
 
 # Work Description
 
@@ -109,7 +107,8 @@ Haribhaṭṭa's Jātakamālā ("Garland of Birth Stories") retells 35 former li
 
 # Translations
 
-<!-- TODO: candidates to check: Peter Khoroche's English translation (2017, cited in the edition's introduction); Hahn's English and German translations of individual legends (listed in the edition's introduction, pp. 20–21 and 28–29). -->
+- P. Khoroche's English translation (2017, cited in the edition's introduction)...
+- M. Hahn's English and German translations of individual legends (listed in the edition's introduction, pp. 20–21 and 28–29)...
 
 # Source Collection
 
@@ -117,11 +116,11 @@ Personal collection of M. Straube.
 
 # Source File License
 
-<!-- TODO: ask Martin -->
+CC BY-SA 4.0
 
 # HANSEL License
 
-<!-- TODO: ask Martin -->
+CC BY-SA 4.0
 
 # Contributors
 
@@ -136,7 +135,7 @@ Personal collection of M. Straube.
 
 # File Creation Method
 
-I (T. Neill) produced this HANSEL edition by transliterating M. Straube's Devanāgarī file, which matches the printed text, and comparing it line by line with his roman file, which preserves word breaks. Differences were resolved by hand until the readings matched the Devanāgarī and the word breaks matched the roman. Page breaks were then added from OCR of the printed book. <!-- TODO: confirm once the OCR step is done; mention † -> #, 〈〉 -> <>, ... -> /// conventions? -->
+I (T. Neill) produced this HANSEL edition by transliterating M. Straube's Devanāgarī file, which matches the printed text, and comparing it line by line with his Roman file, which preserves word breaks. Differences were resolved by hand, using AI to identify relevant differences, until the readings matched the Devanāgarī and the word breaks matched the Roman. Symbols were mostly retained, but 〈〉 was standardized to (). I then added page breaks from OCR of the printed book, created location markers, validated the text content and markup, and published.
 
 # Text Type
 
@@ -146,13 +145,17 @@ Prose with verse
 
 Roman-like (ity evam, not ityevam)
 
+# Additional Notes
+
+- Article in ARIRIAB contains improved text of ch. 35...
+
 # Original Submission Last Updated
 
-<!-- TODO: date of Martin's files (email was July 1, 2026) -->
+2026-07-01
 
 # Text Last Updated
 
-<!-- TODO -->
+2026-12-04
 
 # Metadata Last Updated 
 
