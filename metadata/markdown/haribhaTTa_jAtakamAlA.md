@@ -29,14 +29,6 @@ Straube 2019
 - Series Part: 2
 - Note: The edited text of ch. 35 was later improved by the editor in an article in ARIRIAB...
 
-# Edition PDFs
-
-<!-- TODO: Archive.org link once the excerpt is uploaded (pending Martin's okay) -->
-
-# PDF Page Offset
-
-<!-- TODO: once the Archive.org excerpt exists -->
-
 # Extent
 
 - The complete work is not extant. Of its 35 legends, about 80% of the text survives in Sanskrit (per the edition's introduction, p. 27).
