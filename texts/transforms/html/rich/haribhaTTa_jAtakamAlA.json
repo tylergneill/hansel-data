@@ -1,0 +1,329 @@
+{
+    "title": "haribhaTTa_jAtakamAlA",
+    "has_toc": true,
+    "toc": [
+        {
+            "name": "0. prologue",
+            "page": "41",
+            "id": "0._prologue"
+        },
+        {
+            "name": "1. prabhāsajātakam",
+            "page": "43",
+            "id": "1._prabhāsajātakam"
+        },
+        {
+            "name": "2. badaradvīpajātakam",
+            "page": "57",
+            "id": "2._badaradvīpajātakam"
+        },
+        {
+            "name": "3. dharmakāmajātakam",
+            "page": "67",
+            "id": "3._dharmakāmajātakam"
+        },
+        {
+            "name": "4. śaśajātakam",
+            "page": "81",
+            "id": "4._śaśajātakam"
+        },
+        {
+            "name": "5. candraprabhajātakam",
+            "page": "93",
+            "id": "5._candraprabhajātakam"
+        },
+        {
+            "name": "6. rūpyāvatījātakam",
+            "page": "103",
+            "id": "6._rūpyāvatījātakam"
+        },
+        {
+            "name": "7. śreṣṭhijātakam",
+            "page": "115",
+            "id": "7._śreṣṭhijātakam"
+        },
+        {
+            "name": "8. padmakajātakam",
+            "page": "127",
+            "id": "8._padmakajātakam"
+        },
+        {
+            "name": "9. brahmadattajātakam",
+            "page": "139",
+            "id": "9._brahmadattajātakam"
+        },
+        {
+            "name": "11. mṛgajātakam",
+            "page": "147",
+            "id": "11._mṛgajātakam"
+        },
+        {
+            "name": "12. mayūrajātakam",
+            "page": "159",
+            "id": "12._mayūrajātakam"
+        },
+        {
+            "name": "14. śyāmajātakam",
+            "page": "181",
+            "id": "14._śyāmajātakam"
+        },
+        {
+            "name": "16. kāśisundarajātakam",
+            "page": "193",
+            "id": "16._kāśisundarajātakam"
+        },
+        {
+            "name": "18. priyapiṇḍajātakam",
+            "page": "199",
+            "id": "18._priyapiṇḍajātakam"
+        },
+        {
+            "name": "19. hastijātakam",
+            "page": "205",
+            "id": "19._hastijātakam"
+        },
+        {
+            "name": "20. candrajātakam",
+            "page": "217",
+            "id": "20._candrajātakam"
+        },
+        {
+            "name": "22. mṛgajātakam",
+            "page": "233",
+            "id": "22._mṛgajātakam"
+        },
+        {
+            "name": "23. kanakavarmajātakam",
+            "page": "249",
+            "id": "23._kanakavarmajātakam"
+        },
+        {
+            "name": "24. mūlikajātakam",
+            "page": "273",
+            "id": "24._mūlikajātakam"
+        },
+        {
+            "name": "25. kinnarīsudhanajātakam",
+            "page": "281",
+            "id": "25._kinnarīsudhanajātakam"
+        },
+        {
+            "name": "26. jājvalijātakam",
+            "page": "333",
+            "id": "26._jājvalijātakam"
+        },
+        {
+            "name": "27. keśavajātakam",
+            "page": "341",
+            "id": "27._keśavajātakam"
+        },
+        {
+            "name": "28. padakajātakam",
+            "page": "365",
+            "id": "28._padakajātakam"
+        },
+        {
+            "name": "29. nirupamājātakam",
+            "page": "369",
+            "id": "29._nirupamājātakam"
+        },
+        {
+            "name": "30. ādarśamukhajātakam",
+            "page": "377",
+            "id": "30._ādarśamukhajātakam"
+        },
+        {
+            "name": "32. siṃhajātakam",
+            "page": "383",
+            "id": "32._siṃhajātakam"
+        },
+        {
+            "name": "33. śakrajātakam",
+            "page": "405",
+            "id": "33._śakrajātakam"
+        },
+        {
+            "name": "34. śyenakajātakam",
+            "page": "417",
+            "id": "34._śyenakajātakam"
+        },
+        {
+            "name": "35. sarvārthasiddhajātakam",
+            "page": "433",
+            "id": "35._sarvārthasiddhajātakam"
+        }
+    ],
+    "metadata_entries": [
+        {
+            "type": "field",
+            "label": "Title",
+            "inline_text": "Jātakamālā",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Pandit Work ID",
+            "inline_text": "117112",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Author",
+            "inline_text": "Haribhaṭṭa",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Pandit Author IDs",
+            "inline_text": "117111",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Edition Short",
+            "inline_text": "Straube 2019",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Edition",
+            "inline_text": null,
+            "content_html": "<ul>\n<li>Editor: Martin Straube</li>\n<li>Title: Haribhaṭṭa's Jātakamālā: Critically edited from the manuscripts with the help of earlier work by Michael Hahn</li>\n<li>Place: Pune</li>\n<li>Publisher: Department of Pali, Savitribai Phule Pune University</li>\n<li>Year: 2019</li>\n<li>Series: Pune Indological Series</li>\n<li>Series Part: 2</li>\n<li>Note: The edited text of ch. 35 was later improved by the editor in an article in ARIRIAB...</li>\n</ul>\n"
+        },
+        {
+            "type": "field",
+            "label": "Extent",
+            "inline_text": null,
+            "content_html": "<ul>\n<li>The complete work is not extant. Of its 35 legends, about 80% of the text survives in Sanskrit (per the edition's introduction, p. 27).</li>\n<li>Six legends (10, 13, 15, 17, 21, 31) are lost in Sanskrit and survive only in Tibetan translation; they are not in the edition's Sanskrit text.</li>\n<li>Eleven more (9, 14, 16, 18, 19, 25, 27, 28, 30, 33, 35) are preserved only in part, mostly because folios of manuscript B are missing.</li>\n<li>The edition contains the complete surviving Sanskrit text, with a separate section of variant readings and comments (pp. 449–569), which is not included here.</li>\n<li>The text consists of 1,576 numbered stanzas plus prose, on edition pp. 41–448.</li>\n</ul>\n"
+        },
+        {
+            "type": "field",
+            "label": "File Size (KB)",
+            "inline_text": "449",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Structure",
+            "inline_text": null,
+            "content_html": "<p>Prologue (no. 0) and 35 legends (jātaka), each opening with an introductory stanza and alternating prose and verse. Legends are numbered as in manuscript B and the Tibetan translation, so numbering has gaps where a legend is lost in Sanskrit.</p>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>Jātaka</th>\n<th>ed. p.</th>\n<th>stanzas (full, per edition)</th>\n<th>stanzas in this text</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0</td>\n<td>Prologue</td>\n<td>41</td>\n<td>8</td>\n<td>8</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Prabhāsa</td>\n<td>43</td>\n<td>48</td>\n<td>48</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Badaradvīpa</td>\n<td>57</td>\n<td>37</td>\n<td>37</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Dharmakāma</td>\n<td>67</td>\n<td>55</td>\n<td>55</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Śaśa</td>\n<td>81</td>\n<td>46</td>\n<td>46</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Candraprabha</td>\n<td>93</td>\n<td>40</td>\n<td>38</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Rūpyāvatī</td>\n<td>103</td>\n<td>49</td>\n<td>49</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Śreṣṭhin</td>\n<td>115</td>\n<td>43</td>\n<td>43</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Padmaka</td>\n<td>127</td>\n<td>46</td>\n<td>40</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Brahmadatta</td>\n<td>139</td>\n<td>41</td>\n<td>26 (1–26)</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Hitaiṣin</td>\n<td>––</td>\n<td>35</td>\n<td>lost</td>\n</tr>\n<tr>\n<td>11</td>\n<td>Mṛga</td>\n<td>147</td>\n<td>49</td>\n<td>49</td>\n</tr>\n<tr>\n<td>12</td>\n<td>Mayūra</td>\n<td>159</td>\n<td>84</td>\n<td>83</td>\n</tr>\n<tr>\n<td>13</td>\n<td>Ṛṣi</td>\n<td>––</td>\n<td>45</td>\n<td>lost</td>\n</tr>\n<tr>\n<td>14</td>\n<td>Śyāma</td>\n<td>181</td>\n<td>57</td>\n<td>43 (to 44)</td>\n</tr>\n<tr>\n<td>15</td>\n<td>Ṛṣipañcaka</td>\n<td>––</td>\n<td>31</td>\n<td>lost</td>\n</tr>\n<tr>\n<td>16</td>\n<td>Kāśisundara</td>\n<td>193</td>\n<td>38</td>\n<td>17 (to 18)</td>\n</tr>\n<tr>\n<td>17</td>\n<td>Tāpasa</td>\n<td>––</td>\n<td>27</td>\n<td>lost</td>\n</tr>\n<tr>\n<td>18</td>\n<td>Priyapiṇḍa</td>\n<td>199</td>\n<td>83</td>\n<td>16 (from 67)</td>\n</tr>\n<tr>\n<td>19</td>\n<td>Hastin</td>\n<td>205</td>\n<td>43</td>\n<td>43</td>\n</tr>\n<tr>\n<td>20</td>\n<td>Candra</td>\n<td>217</td>\n<td>66</td>\n<td>66</td>\n</tr>\n<tr>\n<td>21</td>\n<td>Dardara</td>\n<td>––</td>\n<td>27</td>\n<td>lost</td>\n</tr>\n<tr>\n<td>22</td>\n<td>Mṛga</td>\n<td>233</td>\n<td>76</td>\n<td>76</td>\n</tr>\n<tr>\n<td>23</td>\n<td>Kanakavarman</td>\n<td>249</td>\n<td>90</td>\n<td>89</td>\n</tr>\n<tr>\n<td>24</td>\n<td>Mūlika</td>\n<td>273</td>\n<td>32</td>\n<td>32</td>\n</tr>\n<tr>\n<td>25</td>\n<td>Kinnarīsudhana</td>\n<td>281</td>\n<td>242</td>\n<td>207</td>\n</tr>\n<tr>\n<td>26</td>\n<td>Jājvalin</td>\n<td>333</td>\n<td>28</td>\n<td>28</td>\n</tr>\n<tr>\n<td>27</td>\n<td>Keśava</td>\n<td>341</td>\n<td>97</td>\n<td>92 (1–92)</td>\n</tr>\n<tr>\n<td>28</td>\n<td>Padaka</td>\n<td>365</td>\n<td>43</td>\n<td>11 (from 33)</td>\n</tr>\n<tr>\n<td>29</td>\n<td>Nirupamā</td>\n<td>369</td>\n<td>36</td>\n<td>29 (1–29)</td>\n</tr>\n<tr>\n<td>30</td>\n<td>Ādarśamukha</td>\n<td>377</td>\n<td>43</td>\n<td>21 (11–32)</td>\n</tr>\n<tr>\n<td>31</td>\n<td>(title uncertain)</td>\n<td>––</td>\n<td>26</td>\n<td>lost</td>\n</tr>\n<tr>\n<td>32</td>\n<td>Siṃha</td>\n<td>383</td>\n<td>101</td>\n<td>101</td>\n</tr>\n<tr>\n<td>33</td>\n<td>Śakra</td>\n<td>405</td>\n<td>79</td>\n<td>56</td>\n</tr>\n<tr>\n<td>34</td>\n<td>Śyenaka</td>\n<td>417</td>\n<td>74</td>\n<td>74</td>\n</tr>\n<tr>\n<td>35</td>\n<td>Sarvārthasiddha</td>\n<td>433</td>\n<td>58</td>\n<td>53</td>\n</tr>\n</tbody>\n</table>\n<p>The \"full\" stanza counts come from the edition's table (pp. 28–29), which counts spurious stanzas and, where the Sanskrit is missing, follows the Tibetan. The edition also uses titles ending in -jātakam in its table of contents (e.g. Prabhāsajātakam).</p>\n<p>Location markers are of the form <code>[{page},{line}]</code> (e.g. <code>[41,3]</code>), both for prose and blocks of verse.</p>\n"
+        },
+        {
+            "type": "field",
+            "label": "Work Description",
+            "inline_text": "Haribhaṭṭa's Jātakamālā (\"Garland of Birth Stories\") retells 35 former lives of the Buddha in ornate Sanskrit prose and verse, in the wake of Āryaśūra's earlier Jātakamālā, which the author praises in his prologue. Almost nothing is known of the author, and even the form of his name (Haribhaṭṭa or Haribhaṭa) is uncertain; a probable quotation in a Chinese sūtra collection suggests a date before 445 CE. The work was long known only from its 12th-century Tibetan translation, until Michael Hahn found eleven of its legends in Nepalese compilations of Buddhist stories and a fragmentary Sanskrit manuscript surfaced in 2004. Martin Straube's 2019 edition, built on Hahn's work and a fresh assessment of the manuscripts, presents all the Sanskrit that survives, about four fifths of the whole.",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Genres",
+            "inline_text": null,
+            "content_html": "<ul>\n<li>Kāvya</li>\n<li>Bauddha</li>\n</ul>\n"
+        },
+        {
+            "type": "field",
+            "label": "Translations",
+            "inline_text": null,
+            "content_html": "<ul>\n<li>P. Khoroche's English translation (2017, cited in the edition's introduction)...</li>\n<li>M. Hahn's English and German translations of individual legends (listed in the edition's introduction, pp. 20–21 and 28–29)...</li>\n</ul>\n"
+        },
+        {
+            "type": "field",
+            "label": "Source Collection",
+            "inline_text": "Personal collection of M. Straube.",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Source File License",
+            "inline_text": "CC BY-SA 4.0",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "HANSEL License",
+            "inline_text": "CC BY-SA 4.0",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Contributors",
+            "inline_text": null,
+            "content_html": "<ul>\n<li>Martin Straube</li>\n<li>Tyler Neill</li>\n</ul>\n"
+        },
+        {
+            "type": "field",
+            "label": "Digitization Notes",
+            "inline_text": null,
+            "content_html": "<ul>\n<li>(2019) M. Straube: Published the printed edition, typeset by himself.</li>\n<li>(July 2026) M. Straube: Submitted the text to HANSEL as two plain-text files: Devanāgarī (same as printed) and roman (with word breaks, possibly lacking some late corrections), along with a PDF of the printed book and an article with an improved text of ch. 35.</li>\n<li>(Dec 2026) T. Neill: Transliterated the Devanāgarī, reconciled it with the roman file until the two agreed in everything but spacing, and processed for HANSEL.</li>\n</ul>\n"
+        },
+        {
+            "type": "field",
+            "label": "File Creation Method",
+            "inline_text": "I (T. Neill) produced this HANSEL edition by transliterating M. Straube's Devanāgarī file, which matches the printed text, and comparing it line by line with his Roman file, which preserves word breaks. Differences were resolved by hand, using AI to identify relevant differences, until the readings matched the Devanāgarī and the word breaks matched the Roman. Symbols were mostly retained, but 〈〉 was standardized to (). I then added page breaks from OCR of the printed book, created location markers, validated the text content and markup, and published.",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Text Type",
+            "inline_text": "Prose with verse",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Word Division Style",
+            "inline_text": "Roman-like (ity evam, not ityevam)",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Additional Notes",
+            "inline_text": null,
+            "content_html": "<ul>\n<li>Article in ARIRIAB contains improved text of ch. 35...</li>\n</ul>\n"
+        },
+        {
+            "type": "field",
+            "label": "Original Submission Last Updated",
+            "inline_text": "2026-07-01",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Text Last Updated",
+            "inline_text": "2026-12-04",
+            "content_html": ""
+        },
+        {
+            "type": "field",
+            "label": "Metadata Last Updated",
+            "inline_text": "2026-12-04",
+            "content_html": ""
+        },
+        {
+            "type": "corrections",
+            "count": 2,
+            "rows": [
+                {
+                    "sic": "ṇda",
+                    "corr": "ṇḍa",
+                    "page": "226",
+                    "line": "9",
+                    "coord_id": "226_6"
+                },
+                {
+                    "sic": "",
+                    "corr": " ",
+                    "page": "442",
+                    "line": "19",
+                    "coord_id": "442_18"
+                }
+            ]
+        }
+    ],
+    "has_verses": true,
+    "has_editorial_coords": true,
+    "has_line_breaks": true,
+    "has_corrections": true,
+    "no_line_numbers": false,
+    "drama": false,
+    "has_chaya": false
+}
