@@ -52,7 +52,7 @@ after the transfer, and the alignment ratio. A "diff" flag usually means a
 lacuna (target "..." vs source "- - -") or a heading present in only one
 text; "low ratio" means the page text genuinely differs. Pass
 --count-structural if the print gives headings their own line, and pass it
-to add_line_numbers.py as well when filling [] with [page,line].
+to fill_location_markers.py as well when filling [] with [page,line].
 
 Example:
     python transfer_line_breaks.py --target structured.txt --source raw_ocr.txt -o out.txt --report report.txt
