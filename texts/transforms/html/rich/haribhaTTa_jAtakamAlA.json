@@ -188,7 +188,7 @@
             "type": "field",
             "label": "Edition",
             "inline_text": null,
-            "content_html": "<ul>\n<li>Editor: Martin Straube</li>\n<li>Title: Haribhaṭṭa's Jātakamālā: Critically edited from the manuscripts with the help of earlier work by Michael Hahn</li>\n<li>Place: Pune</li>\n<li>Publisher: Department of Pali, Savitribai Phule Pune University</li>\n<li>Year: 2019</li>\n<li>Series: Pune Indological Series</li>\n<li>Series Part: 2</li>\n<li>Note: The edited text of ch. 35 was later improved by the editor in an article in ARIRIAB...</li>\n</ul>\n"
+            "content_html": "<ul>\n<li>Editor: Martin Straube</li>\n<li>Title: Haribhaṭṭa's Jātakamālā: Critically edited from the manuscripts with the help of earlier work by Michael Hahn</li>\n<li>Place: Pune</li>\n<li>Publisher: Department of Pali, Savitribai Phule Pune University</li>\n<li>Year: 2019</li>\n<li>Series: Pune Indological Series</li>\n<li>Series Part: 2</li>\n<li>Note: The text of ch. 35 was slightly improved by the editor in a 2026 article in ARIRIAB.</li>\n</ul>\n"
         },
         {
             "type": "field",
@@ -224,7 +224,7 @@
             "type": "field",
             "label": "Translations",
             "inline_text": null,
-            "content_html": "<ul>\n<li>P. Khoroche's English translation (2017, cited in the edition's introduction)...</li>\n<li>M. Hahn's English and German translations of individual legends (listed in the edition's introduction, pp. 20–21 and 28–29)...</li>\n</ul>\n"
+            "content_html": "<ul>\n<li>English translations of 24 of 35 legends (1–9, 11, 12, 14, 19, 20, 22–27, 29, and 32–34), P. Khoroche, 2017, “Once a Peacock, Once an Actress: Twenty-Four Lives of the Bodhisattva from Haribhatta’s ‘Jatakamala’”, <a href=\"https://press.uchicago.edu/ucp/books/book/chicago/O/bo26691874.html\">University of Chicago Press</a>.</li>\n<li>English and German translations of prologue and 9 of 35 legends, M. Hahn, 1973–2012, listed in the 2019 edition's introduction, pp. 20–21 and 28–29. English: prologue (Hahn 2011a, p. 3 ff.), 1 (Hahn 2006), 6 (Hahn 2007b), 24 (Hahn 2012), 26 (Hahn 2005a). German: 11 (Hahn/Klaus 1983), 14 (Demoto/Hahn 2010), 21 (Hahn 1979), 30 (Hahn 1973), 31 (Hahn 1980).</li>\n</ul>\n"
         },
         {
             "type": "field",
@@ -254,12 +254,12 @@
             "type": "field",
             "label": "Digitization Notes",
             "inline_text": null,
-            "content_html": "<ul>\n<li>(2019) M. Straube: Published the printed edition, typeset by himself.</li>\n<li>(July 2026) M. Straube: Submitted the text to HANSEL as two plain-text files: Devanāgarī (same as printed) and roman (with word breaks, possibly lacking some late corrections), along with a PDF of the printed book and an article with an improved text of ch. 35.</li>\n<li>(Dec 2026) T. Neill: Transliterated the Devanāgarī, reconciled it with the roman file until the two agreed in everything but spacing, and processed for HANSEL.</li>\n</ul>\n"
+            "content_html": "<ul>\n<li>(2019) M. Straube: Published the printed edition.</li>\n<li>(July 2026) M. Straube: Submitted to HANSEL as two plain-text files: Devanāgarī (same as printed) and Roman (with word breaks, lacking some late corrections), along with a PDF of the printed book and an article with an improved text of ch. 35.</li>\n<li>(Dec 2026) T. Neill: Transliterated the Devanāgarī, retained its readings while incorporating the inter-word spacing from the Roman file, and processed for HANSEL. Made improvements to ch. 35 according to 2026 article.</li>\n</ul>\n"
         },
         {
             "type": "field",
             "label": "File Creation Method",
-            "inline_text": "I (T. Neill) produced this HANSEL edition by transliterating M. Straube's Devanāgarī file, which matches the printed text, and comparing it line by line with his Roman file, which preserves word breaks. Differences were resolved by hand, using AI to identify relevant differences, until the readings matched the Devanāgarī and the word breaks matched the Roman. Symbols were mostly retained, but 〈〉 was standardized to (). I then added page breaks from OCR of the printed book, created location markers, validated the text content and markup, and published.",
+            "inline_text": "I (T. Neill) produced this HANSEL edition by transliterating M. Straube's Devanāgarī file, which matches the printed text, and comparing it line by line with his Roman file, which preserves word breaks. Differences were resolved by hand, using AI to identify relevant differences, until the readings matched the Devanāgarī and the word breaks matched the Roman. Symbols were mostly retained as-is, but 〈〉 for tentatively restored missing text was standardized to (). I then added page and line breaks using OCR of the printed book, created location markers, and validated the text content and markup. Finally, I incorporated improvements from the 2026 article.",
             "content_html": ""
         },
         {
@@ -278,7 +278,7 @@
             "type": "field",
             "label": "Additional Notes",
             "inline_text": null,
-            "content_html": "<ul>\n<li>Article in ARIRIAB contains improved text of ch. 35...</li>\n</ul>\n"
+            "content_html": "<ul>\n<li>Ch. 35 improvements from: Straube, M, 2026. \"All aims accomplished: Quest and enlightenment of the Bodhisattva as told in the concluding chapter of Haribhaṭṭa's <em>Jātakamālā</em>.\" <em>Annual Report of the International Research Institute for Advanced Buddhology at Soka University (ARIRIAB)</em> 29: 139–181.</li>\n</ul>\n"
         },
         {
             "type": "field",
@@ -289,18 +289,18 @@
         {
             "type": "field",
             "label": "Text Last Updated",
-            "inline_text": "2026-12-04",
+            "inline_text": "2026-12-06",
             "content_html": ""
         },
         {
             "type": "field",
             "label": "Metadata Last Updated",
-            "inline_text": "2026-12-04",
+            "inline_text": "2026-12-06",
             "content_html": ""
         },
         {
             "type": "corrections",
-            "count": 2,
+            "count": 20,
             "rows": [
                 {
                     "sic": "ṇda",
@@ -311,10 +311,136 @@
                 },
                 {
                     "sic": "",
+                    "corr": "|",
+                    "page": "435",
+                    "line": "12",
+                    "coord_id": "435_10"
+                },
+                {
+                    "sic": "",
+                    "corr": "na",
+                    "page": "437",
+                    "line": "18",
+                    "coord_id": "437_12"
+                },
+                {
+                    "sic": "vi",
+                    "corr": "ve",
+                    "page": "438",
+                    "line": "11",
+                    "coord_id": "438_9"
+                },
+                {
+                    "sic": "dhūta",
+                    "corr": "baddha",
+                    "page": "440",
+                    "line": "7",
+                    "coord_id": "440_7"
+                },
+                {
+                    "sic": "",
+                    "corr": " ",
+                    "page": "441",
+                    "line": "4",
+                    "coord_id": "440_19"
+                },
+                {
+                    "sic": "",
                     "corr": " ",
                     "page": "442",
                     "line": "19",
                     "coord_id": "442_18"
+                },
+                {
+                    "sic": "ra",
+                    "corr": "rā",
+                    "page": "442",
+                    "line": "20",
+                    "coord_id": "442_18"
+                },
+                {
+                    "sic": "",
+                    "corr": "|",
+                    "page": "442",
+                    "line": "20",
+                    "coord_id": "442_18"
+                },
+                {
+                    "sic": "|",
+                    "corr": "",
+                    "page": "442",
+                    "line": "21",
+                    "coord_id": "442_18"
+                },
+                {
+                    "sic": "",
+                    "corr": "tatra",
+                    "page": "443",
+                    "line": "4",
+                    "coord_id": "442_18"
+                },
+                {
+                    "sic": "vya",
+                    "corr": "vyā",
+                    "page": "443",
+                    "line": "9",
+                    "coord_id": "442_18"
+                },
+                {
+                    "sic": "",
+                    "corr": "ṃ ",
+                    "page": "444",
+                    "line": "6",
+                    "coord_id": "444_1"
+                },
+                {
+                    "sic": "su",
+                    "corr": "",
+                    "page": "445",
+                    "line": "6",
+                    "coord_id": "445_5"
+                },
+                {
+                    "sic": "ki",
+                    "corr": "kā",
+                    "page": "445",
+                    "line": "17",
+                    "coord_id": "445_8"
+                },
+                {
+                    "sic": "bhi",
+                    "corr": "dhi",
+                    "page": "446",
+                    "line": "9",
+                    "coord_id": "445_8"
+                },
+                {
+                    "sic": "bhruvā",
+                    "corr": "tviṣā",
+                    "page": "447",
+                    "line": "1",
+                    "coord_id": "446_15"
+                },
+                {
+                    "sic": "ka",
+                    "corr": "dha",
+                    "page": "447",
+                    "line": "11",
+                    "coord_id": "447_10"
+                },
+                {
+                    "sic": "saṃ",
+                    "corr": "cet ",
+                    "page": "447",
+                    "line": "14",
+                    "coord_id": "447_10"
+                },
+                {
+                    "sic": "ṃ",
+                    "corr": "",
+                    "page": "447",
+                    "line": "14",
+                    "coord_id": "447_10"
                 }
             ]
         }

@@ -27,7 +27,7 @@ Straube 2019
 - Year: 2019
 - Series: Pune Indological Series
 - Series Part: 2
-- Note: The edited text of ch. 35 was later improved by the editor in an article in ARIRIAB...
+- Note: The text of ch. 35 was slightly improved by the editor in a 2026 article in ARIRIAB.
 
 # Extent
 
@@ -99,8 +99,8 @@ Haribhaṭṭa's Jātakamālā ("Garland of Birth Stories") retells 35 former li
 
 # Translations
 
-- P. Khoroche's English translation (2017, cited in the edition's introduction)...
-- M. Hahn's English and German translations of individual legends (listed in the edition's introduction, pp. 20–21 and 28–29)...
+- English translations of 24 of 35 legends (1–9, 11, 12, 14, 19, 20, 22–27, 29, and 32–34), P. Khoroche, 2017, “Once a Peacock, Once an Actress: Twenty-Four Lives of the Bodhisattva from Haribhatta’s ‘Jatakamala’”, [University of Chicago Press](https://press.uchicago.edu/ucp/books/book/chicago/O/bo26691874.html).
+- English and German translations of prologue and 9 of 35 legends, M. Hahn, 1973–2012, listed in the 2019 edition's introduction, pp. 20–21 and 28–29. English: prologue (Hahn 2011a, p. 3 ff.), 1 (Hahn 2006), 6 (Hahn 2007b), 24 (Hahn 2012), 26 (Hahn 2005a). German: 11 (Hahn/Klaus 1983), 14 (Demoto/Hahn 2010), 21 (Hahn 1979), 30 (Hahn 1973), 31 (Hahn 1980).
 
 # Source Collection
 
@@ -121,13 +121,13 @@ CC BY-SA 4.0
 
 # Digitization Notes
 
-- (2019) M. Straube: Published the printed edition, typeset by himself.
-- (July 2026) M. Straube: Submitted the text to HANSEL as two plain-text files: Devanāgarī (same as printed) and roman (with word breaks, possibly lacking some late corrections), along with a PDF of the printed book and an article with an improved text of ch. 35.
-- (Dec 2026) T. Neill: Transliterated the Devanāgarī, reconciled it with the roman file until the two agreed in everything but spacing, and processed for HANSEL.
+- (2019) M. Straube: Published the printed edition.
+- (July 2026) M. Straube: Submitted to HANSEL as two plain-text files: Devanāgarī (same as printed) and Roman (with word breaks, lacking some late corrections), along with a PDF of the printed book and an article with an improved text of ch. 35.
+- (Dec 2026) T. Neill: Transliterated the Devanāgarī, retained its readings while incorporating the inter-word spacing from the Roman file, and processed for HANSEL. Made improvements to ch. 35 according to 2026 article.
 
 # File Creation Method
 
-I (T. Neill) produced this HANSEL edition by transliterating M. Straube's Devanāgarī file, which matches the printed text, and comparing it line by line with his Roman file, which preserves word breaks. Differences were resolved by hand, using AI to identify relevant differences, until the readings matched the Devanāgarī and the word breaks matched the Roman. Symbols were mostly retained, but 〈〉 was standardized to (). I then added page breaks from OCR of the printed book, created location markers, validated the text content and markup, and published.
+I (T. Neill) produced this HANSEL edition by transliterating M. Straube's Devanāgarī file, which matches the printed text, and comparing it line by line with his Roman file, which preserves word breaks. Differences were resolved by hand, using AI to identify relevant differences, until the readings matched the Devanāgarī and the word breaks matched the Roman. Symbols were mostly retained as-is, but 〈〉 for tentatively restored missing text was standardized to (). I then added page and line breaks using OCR of the printed book, created location markers, and validated the text content and markup. Finally, I incorporated improvements from the 2026 article.
 
 # Text Type
 
@@ -139,7 +139,7 @@ Roman-like (ity evam, not ityevam)
 
 # Additional Notes
 
-- Article in ARIRIAB contains improved text of ch. 35...
+- Ch. 35 improvements from: Straube, M, 2026. "All aims accomplished: Quest and enlightenment of the Bodhisattva as told in the concluding chapter of Haribhaṭṭa's *Jātakamālā*." *Annual Report of the International Research Institute for Advanced Buddhology at Soka University (ARIRIAB)* 29: 139–181.
 
 # Original Submission Last Updated
 
@@ -147,8 +147,8 @@ Roman-like (ity evam, not ityevam)
 
 # Text Last Updated
 
-2026-12-04
+2026-12-06
 
 # Metadata Last Updated 
 
-2026-12-04
+2026-12-06

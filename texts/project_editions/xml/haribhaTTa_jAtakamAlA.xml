@@ -45,7 +45,7 @@
             <p>HANSEL assumes no responsibility for unauthorised use that infringes rights.</p>
           </licence>
         </availability>
-        <date when="2026-12-04">December 04, 2026</date>
+        <date when="2026-12-06">December 06, 2026</date>
       </publicationStmt>
       <notesStmt>
         <note>Haribhaṭṭa's Jātakamālā ("Garland of Birth Stories") retells 35 former lives of the Buddha in ornate Sanskrit prose and verse, in the wake of Āryaśūra's earlier Jātakamālā, which the author praises in his prologue. Almost nothing is known of the author, and even the form of his name (Haribhaṭṭa or Haribhaṭa) is uncertain; a probable quotation in a Chinese sūtra collection suggests a date before 445 CE. The work was long known only from its 12th-century Tibetan translation, until Michael Hahn found eleven of its legends in Nepalese compilations of Buddhist stories and a fragmentary Sanskrit manuscript surfaced in 2004. Martin Straube's 2019 edition, built on Hahn's work and a fresh assessment of the manuscripts, presents all the Sanskrit that survives, about four fifths of the whole.</note>
@@ -61,13 +61,13 @@
             <title level="s">Pune Indological Series</title>
             <biblScope>2</biblScope>
           </series>
-          <note>The edited text of ch. 35 was later improved by the editor in an article in ARIRIAB...</note>
+          <note>The text of ch. 35 was slightly improved by the editor in a 2026 article in ARIRIAB.</note>
         </bibl>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p xml:id="file-creation-method">I (T. Neill) produced this HANSEL edition by transliterating M. Straube's Devanāgarī file, which matches the printed text, and comparing it line by line with his Roman file, which preserves word breaks. Differences were resolved by hand, using AI to identify relevant differences, until the readings matched the Devanāgarī and the word breaks matched the Roman. Symbols were mostly retained, but 〈〉 was standardized to (). I then added page breaks from OCR of the printed book, created location markers, validated the text content and markup, and published.</p>
+        <p xml:id="file-creation-method">I (T. Neill) produced this HANSEL edition by transliterating M. Straube's Devanāgarī file, which matches the printed text, and comparing it line by line with his Roman file, which preserves word breaks. Differences were resolved by hand, using AI to identify relevant differences, until the readings matched the Devanāgarī and the word breaks matched the Roman. Symbols were mostly retained as-is, but 〈〉 for tentatively restored missing text was standardized to (). I then added page and line breaks using OCR of the printed book, created location markers, and validated the text content and markup. Finally, I incorporated improvements from the 2026 article.</p>
         <p xml:id="transliteration">
           The source edition is printed in Devanāgarī; the electronic text uses lossless IAST transliteration.
           IAST differs slightly from ISO 15919; conversion can be achieved via:
@@ -113,9 +113,9 @@
       </editorialDecl>
     </encodingDesc>
     <revisionDesc>
-      <change when="2019" who="M. Straube"><date>2019</date>: Published the printed edition, typeset by himself.</change>
-      <change when="2026-07" who="M. Straube"><date>July 2026</date>: Submitted the text to HANSEL as two plain-text files: Devanāgarī (same as printed) and roman (with word breaks, possibly lacking some late corrections), along with a PDF of the printed book and an article with an improved text of ch. 35.</change>
-      <change when="2026-12" who="T. Neill"><date>Dec 2026</date>: Transliterated the Devanāgarī, reconciled it with the roman file until the two agreed in everything but spacing, and processed for HANSEL.</change>
+      <change when="2019" who="M. Straube"><date>2019</date>: Published the printed edition.</change>
+      <change when="2026-07" who="M. Straube"><date>July 2026</date>: Submitted to HANSEL as two plain-text files: Devanāgarī (same as printed) and Roman (with word breaks, lacking some late corrections), along with a PDF of the printed book and an article with an improved text of ch. 35.</change>
+      <change when="2026-12" who="T. Neill"><date>Dec 2026</date>: Transliterated the Devanāgarī, retained its readings while incorporating the inter-word spacing from the Roman file, and processed for HANSEL. Made improvements to ch. 35 according to 2026 article.</change>
     </revisionDesc>
   </teiHeader>
   <text>
@@ -7374,7 +7374,7 @@
         <p xml:id="p433_l6" n="433,6">tadyathānuśrūyate | sakalapāramitādhigamāt pratyāsannabodhiḥ svaprabhayāvabhāsitāṅgaḥ <lb n="7"/> kadācid bodhisattvas tuṣitabhavane samudapādi | sa ca mahātmā tannivāsināṃ devānāṃ <lb n="8"/> dharmyayā kathayā sanmārgam abhiprakāśyaivam acintayat | kṛtayuge hi dharmaparāyaṇo <lb n="9"/> lokaḥ sukham avatāryate satpatham | asmiṃs tu kaliyuge madamānalobharāgadveṣamoha<lb n="10" break="no"/>vaśīkṛtāḥ prāṇinaḥ sukhalavamohitātmāno durgatiparāyaṇāḥ | tan mayā yuktaṃ <lb n="11"/> bodhim abhigamya saṃsārāj jagad uddhartum iti | madhyadeśe ca śraddhāviśuddhamanā lokaḥ | <lb n="12"/> yaś caiṣa śuddhodanaḥ kapilavastuni nagare narapatir ayam atīvasaccaritena maharṣīn apy ati<lb n="13" break="no"/>śete | tad asyaivāgramahiṣyā māyāyāḥ kukṣau janmaparigrahaṃ kariṣyāmīti vicintya <lb n="14"/> niśi suptāyāḥ svapne <lb n="15"/></p>
         <lg xml:id="p433_l15" n="433,15">
           <l>kṛtvā himādridhavalaṃ guruṣaḍviṣāṇaṃ<caesura/><lb n="16"/> dānādhivāsitamukhaṃ dviradasya rūpam |<lb n="17"/></l>
-          <l>śuddhodanasya vasudhādhipatermahiṣyāḥ<caesura/><lb n="18"/> kukṣiṃ viveśa sa jagadvyasanakṣayāya || 35.2 ||<pb n="434"/></l>
+          <l>śuddhodanasya vasudhādhipater mahiṣyāḥ<caesura/><lb n="18"/> kukṣiṃ viveśa sa jagadvyasanakṣayāya || 35.2 ||<pb n="434"/></l>
         </lg>
         <p xml:id="p434_l1" n="434,1">atha devī mahāmāyā rājñe taṃ svapnaṃ nivedayām āsa | deva svapne kila mamādya śara<lb n="2" break="no"/>dāmbudharāvadātaḥ ṣaḍdanto gajendro dakṣiṇaṃ kukṣiṃ bhittvodaraṃ praviṣṭa iti | tataḥ sa <lb n="3"/> rājā taṃ svapnaṃ svapnaphalavidāṃ dvijātīnāṃ purastād varṇayām āsa | te ca brāhmaṇā<lb n="4" break="no"/>s tam ūcuḥ | mahārāja cakravartī te putro bhaviṣyatīti | sa ca rājā pratītamanā<lb n="5" break="no"/>s tān dvijātīn satkṛtya visasarja | <lb n="6"/></p>
         <lg type="group" n="434,6" xml:id="p434_l6">
@@ -7383,7 +7383,7 @@
             <l>jagāmānumate rājñaḥ saṃbhūtottamadohadā || 35.3 ||<lb n="8"/></l>
           </lg>
           <lg>
-            <l>śākhāmālambamānāyāḥ puṣpabhārāvalambinīm |<lb n="9"/></l>
+            <l>śākhām ālambamānāyāḥ puṣpabhārāvalambinīm |<lb n="9"/></l>
             <l>devyāḥ kukṣiṃ vibhidyāśu bodhisattvo viniryayau || 35.4 ||<lb n="10"/></l>
           </lg>
           <lg>
@@ -7401,10 +7401,10 @@
         </lg>
         <p xml:id="p435_l1" n="435,1">ayam ayaṃ mahātmā dharmarājo 'bhiṣikta iti pramuditamanobhir amaraiś cāmbaratale dundu<lb n="2" break="no"/>bhayo 'bhijaghnire | śibikāṃ cādhiruhya devī bodhisattvam ādāya svabhavanam agamat | <lb n="3"/> athātyadbhutavismitamanāḥ śuddhodanaḥ sarvabandhanamokṣaṃ kārayitvā samucchrita<lb n="4" break="no"/>dhvajapatākāvicitravipaṇimārgam atisurabhigandhodakokṣitavasudhātalam abhinavakusu<lb n="5" break="no"/>mopahāraśabalarathyāntaraṃ kapilavastunagaram akārayat | <lb n="6"/></p>
         <lg xml:id="p435_l6" n="435,6">
-          <l>śabalahariṇakṛtticchāditaskandhadeśaṃ<caesura/><lb n="7"/> nicayamanalabhāsāmudvahantaṃ jaṭānām |<lb n="8"/></l>
+          <l>śabalahariṇakṛtticchāditaskandhadeśaṃ<caesura/><lb n="7"/> nicayam analabhāsām udvahantaṃ jaṭānām |<lb n="8"/></l>
           <l>asitam anasitānāṃ karmaṇāṃ saṃnidhānaṃ<caesura/><lb n="9"/> kṣitipatir aśṛṇot khād āpatantaṃ janebhyaḥ || 35.8 ||<lb n="10"/></l>
         </lg>
-        <p xml:id="p435_l10" n="435,10">atha sa rājābhyutthāya taṃ maharṣiṃ viditabodhisattvajanmānaṃ praviśantam abhigamyā<lb n="11" break="no"/>bhivādyārghapradānādinā ca satkāreṇa satkṛtya kṛtāsanaparigrahaṃ cainaṃ kuśalaṃ pṛṣṭvā <lb n="12"/> dhātryaṅkagataṃ bodhisattvaṃ darśayann uvāca | bhagavan dṛśyatāṃ tāvad ayaṃ me tanayaḥ kiṃ <lb n="13"/> dīrghāyuḥ syād iti | athāsito bodhisattvam ā(dāyā)lokya caivam acintayat | <lb n="14"/></p>
+        <p xml:id="p435_l10" n="435,10">atha sa rājābhyutthāya taṃ maharṣiṃ viditabodhisattvajanmānaṃ praviśantam abhigamyā<lb n="11" break="no"/>bhivādyārghapradānādinā ca satkāreṇa satkṛtya kṛtāsanaparigrahaṃ cainaṃ kuśalaṃ pṛṣṭvā <lb n="12"/> dhātryaṅkagataṃ bodhisattvaṃ darśayann uvāca | bhagavan dṛśyatāṃ tāvad ayaṃ me tanayaḥ <supplied>|</supplied> kiṃ <lb n="13"/> dīrghāyuḥ syād iti | athāsito bodhisattvam ā(dāyā)lokya caivam acintayat | <lb n="14"/></p>
         <lg type="group" n="435,14" xml:id="p435_l14">
           <lg>
             <l>yathāyaṃ lakṣaṇaiḥ spaṣṭair bhūṣaṇair iva bhūṣitaḥ |<lb n="15"/></l>
@@ -7412,14 +7412,14 @@
           </lg>
           <lg>
             <l>yadāyaṃ bhavitā buddho yāsyāmi maraṇaṃ tadā |<lb n="17"/></l>
-            <l>śroṣyantyasmātkathāṃ dharmyāṃ ye te dhanyāḥ śarīriṇaḥ || 35.10 ||<lb n="18"/></l>
+            <l>śroṣyanty asmāt kathāṃ dharmyāṃ ye te dhanyāḥ śarīriṇaḥ || 35.10 ||<lb n="18"/></l>
           </lg>
           <lg>
             <l>iti cintayatas tasya maharṣeḥ śuddhacetasaḥ |<lb n="19"/></l>
             <l>nayane natapakṣmāgre babhūvatur udaśruṇī || 35.11 ||<lb n="20"/></l>
           </lg>
         </lg>
-        <p xml:id="p435_l20" n="435,20">atha śuddhodanaḥ sāsranayanam asitam avalokya sasaṃbhramam uvāca | niyatam ayam a<lb n="21" break="no"/>lpāyuḥ | tena bhagavān sāsralocanaḥ saṃvṛttaḥ | kaṣṭam avikasitam eva me tanayakamalam <pb n="436"/> idam antakadviradapatir unmūlayiṣyati | asito 'bravīt | alam alaṃ mahārāja <lb n="2"/> śokena | aham ātmānam anuśocāmi | yadāyaṃ viṣayānutsṛjya jarāmaraṇagrastā<lb n="3" break="no"/>n dehino 'valokya saṃvignamanās tapovanaṃ gatvā buddho bhaviṣyati tadāhaṃ pañcatvam upa<lb n="4" break="no"/>yāsyāmīty ato mama śokena sāsram idaṃ cakṣuḥ kṛtam itya bhidhāya gate tasmin maharṣau <lb n="5"/> siddhārtha iti nāma bodhisattvasya kṛtvācireṇaiva kālena gurusakāśād adhigatasarva<lb n="6" break="no"/>vijñānasya tasya sadṛśāt kulād yaśodharāṃ nāma varayitvā vadhūm ānināya | katham ayaṃ <lb n="7"/> jarāmaraṇarogān abhijña eva me (tanayaḥ) syād iti vicintya śuddhodano 'ntarbhavana <lb n="8"/> evāntaḥpuramadhyavartinam avicchinnanṛttagītāvalokanaśravaṇaparāyaṇaṃ bodhisattvaṃ <lb n="9"/> kārayām āsa | sa ca yaśodharāyāṃ rāhulaṃ nāma tanayaṃ janayitvā kadācid gītopani<lb n="10" break="no"/>baddhāni pramadavanāni śrutvā bahirniṣkramaṇāya buddhiṃ kṛtvā pitrābhyanujñāto ratha<lb n="11" break="no"/>varam adhiruhya kṛtaśobhāṃ kapilavastuvīthīm ālokayan paricacāra | <lb n="12"/></p>
+        <p xml:id="p435_l20" n="435,20">atha śuddhodanaḥ sāsranayanam asitam avalokya sasaṃbhramam uvāca | niyatam ayam a<lb n="21" break="no"/>lpāyuḥ | tena bhagavān sāsralocanaḥ saṃvṛttaḥ | kaṣṭam avikasitam eva me tanayakamalam <pb n="436"/> idam antakadviradapatir unmūlayiṣyati | asito 'bravīt | alam alaṃ mahārāja <lb n="2"/> śokena | aham ātmānam anuśocāmi | yadāyaṃ viṣayān utsṛjya jarāmaraṇagrastā<lb n="3" break="no"/>n dehino 'valokya saṃvignamanās tapovanaṃ gatvā buddho bhaviṣyati tadāhaṃ pañcatvam upa<lb n="4" break="no"/>yāsyāmīty ato mama śokena sāsram idaṃ cakṣuḥ kṛtam ity abhidhāya gate tasmin maharṣau <lb n="5"/> siddhārtha iti nāma bodhisattvasya kṛtvācireṇaiva kālena gurusakāśād adhigatasarva<lb n="6" break="no"/>vijñānasya tasya sadṛśāt kulād yaśodharāṃ nāma varayitvā vadhūm ānināya | katham ayaṃ <lb n="7"/> jarāmaraṇarogānabhijña eva me (tanayaḥ) syād iti vicintya śuddhodano 'ntarbhavana <lb n="8"/> evāntaḥpuramadhyavartinam avicchinnanṛttagītāvalokanaśravaṇaparāyaṇaṃ bodhisattvaṃ <lb n="9"/> kārayām āsa | sa ca yaśodharāyāṃ rāhulaṃ nāma tanayaṃ janayitvā kadācid gītopani<lb n="10" break="no"/>baddhāni pramadavanāni śrutvā bahirniṣkramaṇāya buddhiṃ kṛtvā pitrābhyanujñāto ratha<lb n="11" break="no"/>varam adhiruhya kṛtaśobhāṃ kapilavastuvīthīm ālokayan paricacāra | <lb n="12"/></p>
         <lg xml:id="p436_l12" n="436,12">
           <l>śrutvātha taṃ parijanān nayanābhirāmaṃ<caesura/><lb n="13"/> sākṣān manobhavam iva śravaṇāyatākṣam |<lb n="14"/></l>
           <l>taddarśanaṃ prati samutsukamānasānāṃ<caesura/><lb n="15"/> ceṣṭā babhūva vividhā nagarāṅganānām || 35.12 ||<lb n="16"/></l>
@@ -7435,18 +7435,21 @@
             <l>vṛddhaṃ vyalokayad atīvasitottamāṅgaṃ<caesura/><lb n="11"/> śuddhādhivāsaparinirmitam ānatāṅgam || 35.14 ||<lb n="12"/></l>
           </lg>
         </lg>
-        <p xml:id="p437_l12" n="437,12">atha bodhisattvaḥ sārathim apṛcchat | kathaya tāvat kaḥ punar ayam āropitadhanurānata<lb n="13" break="no"/>paridurbalāṅgaḥ pariṇatakāśakusumasitaśirasijaḥ śiraḥprakampeṇa kimapi praṇaya<lb n="14" break="no"/>nn ivālokyate | sārathir uvāca | kumāra jarā nāma sarvalokavyāpinī śarīre<lb n="15" break="no"/>ndriyapāṭavahāriṇī madanakathātiraskaraṇī kupiteva yūnāṃ yauvanamadam utsārayati <lb n="16"/> yayaiṣa imām avasthāṃ nīta iti | atha sa mahātmā punar uvāca | yadi jarā tāru<lb n="17" break="no"/>ṇyam evaṃ vināśayati kā nāma ratir asmin pariṇāmini dehe | sūta uvāca | kumāra <lb n="18"/> na kevalaṃ jarā vyādhir api dhātukṣobhasaṃbhūto dehināṃ mahān arthaḥ | tato 'paro mṛtyu<lb n="19" break="no"/>r nāma sarvakriyāpaharaṇapaṭur anarthataro yaḥ paricintyamāno 'pi śarīriṇāṃ mahad duḥkha<lb n="20" break="no"/>m utpādayati | bodhisattva uvāca | <pb n="438"/></p>
+        <p xml:id="p437_l12" n="437,12">atha bodhisattvaḥ sārathim apṛcchat | kathaya tāvat kaḥ punar ayam āropitadhanurānata<lb n="13" break="no"/>paridurbalāṅgaḥ pariṇatakāśakusumasitaśirasijaḥ śiraḥprakampeṇa kimapi praṇaya<lb n="14" break="no"/>nn ivālokyate | sārathir uvāca | kumāra jarā nāma sarvalokavyāpinī śarīre<lb n="15" break="no"/>ndriyapāṭavahāriṇī madanakathātiraskaraṇī kupiteva yūnāṃ yauvanamadam utsārayati <lb n="16"/> yayaiṣa imām avasthāṃ nīta iti | atha sa mahātmā punar uvāca | yadi jarā tāru<lb n="17" break="no"/>ṇyam evaṃ vināśayati kā nāma ratir asmin pariṇāmini dehe | sūta uvāca | kumāra <lb n="18"/> na kevalaṃ jarā vyādhir api dhātukṣobhasaṃbhūto dehināṃ mahān a<supplied>na</supplied>rthaḥ | tato 'paro mṛtyu<lb n="19" break="no"/>r nāma sarvakriyāpaharaṇapaṭur anarthataro yaḥ paricintyamāno 'pi śarīriṇāṃ mahad duḥkha<lb n="20" break="no"/>m utpādayati | bodhisattva uvāca | <pb n="438"/></p>
         <lg type="group" n="438,1" xml:id="p438_l1">
           <lg>
             <l>tribhir imair anubaddham aho jagan<caesura/><lb n="2"/> maraṇarogajarāribhir anvaham |<lb n="3"/></l>
             <l>mahati nāma bhaye sati dāruṇe<caesura/><lb n="4"/> katham idaṃ viṣayaikaparāyaṇam || 35.15 ||<lb n="5"/></l>
           </lg>
           <lg>
-            <l>iti nivartaya sūta rathaṃ laghu<caesura/><lb n="6"/> vraja gṛhāya punaḥ kimihāsyate |<lb n="7"/></l>
+            <l>iti nivartaya sūta rathaṃ laghu<caesura/><lb n="6"/> vraja gṛhāya punaḥ kim ihāsyate |<lb n="7"/></l>
             <l>maraṇarogajarāpariśaṅkino<caesura/><lb n="8"/> mama bhaviṣyati nopavane ratiḥ || 35.16 ||<lb n="9"/></l>
           </lg>
         </lg>
-        <p xml:id="p438_l9" n="438,9">atha sa rājā saṃvignamanasaṃ bodhisattvaṃ śrutvā tāṃ cāsitasya vācam anusmṛtya bhavi<lb n="10" break="no"/>ṣyattanayaviyogāśaṅkitamanāḥ sārathaye saṃdideśa | pramadavanam eva kumāro netavya <lb n="11"/> iti | sa ca sārathiḥ prasabham enam upavanam eva praviśyābhihitavān | draṣṭum arhaty āyu<lb n="12" break="no"/>ṣmān | iha hi <lb n="13"/></p>
+        <p xml:id="p438_l9" n="438,9">atha sa rājā saṃvignamanasaṃ bodhisattvaṃ śrutvā tāṃ cāsitasya vācam anusmṛtya bhavi<lb n="10" break="no"/>ṣyattanayaviyogāśaṅkitamanāḥ sārathaye saṃdideśa | pramadavanam eva kumāro netavya <lb n="11"/> iti | sa ca sārathiḥ prasabham enam upavanam eva pra<choice>
+            <sic>vi</sic>
+            <corr>ve</corr>
+          </choice>śyābhihitavān | draṣṭum arhaty āyu<lb n="12" break="no"/>ṣmān | iha hi <lb n="13"/></p>
         <lg xml:id="p438_l13" n="438,13">
           <l>kiṃcit kiṃcit kusumahasitavyaktiśobhāvatīnāṃ<caesura/><lb n="14"/> mandaṃ mandaṃ malayamarutā sarpatā nartitānām |<lb n="15"/></l>
           <l>ābhānty āsām upavanalatākanyakānāṃ vijihmāḥ<caesura/><lb n="16"/> paryanteṣu bhramadalikulaśreṇiveṇyaḥ kvaṇantyaḥ || 35.17 ||<lb n="17"/></l>
@@ -7478,7 +7481,10 @@
         </lg>
         <p xml:id="p440_l6" n="440,6">aparā punaḥ sahāsam abhitaḥ sthitvainam abhyadhāt | <lb n="7"/></p>
         <lg xml:id="p440_l7" n="440,7">
-          <l>ādhūtaṃ bakulajyayā madhukaravyādhūtakiñjalkayā<caesura/><lb n="8"/> vinyasyorasi śaṅkhabhaṅgadhavalacchāyaṃ dhanuḥ kausumam |<lb n="9"/></l>
+          <l>ā<choice>
+              <sic>dhūta</sic>
+              <corr>baddha</corr>
+            </choice>ṃ bakulajyayā madhukaravyādhūtakiñjalkayā<caesura/><lb n="8"/> vinyasyorasi śaṅkhabhaṅgadhavalacchāyaṃ dhanuḥ kausumam |<lb n="9"/></l>
           <l>gāmbhīryād avadhīrayantam abalās tvām ājighāṃsuḥ smaraḥ<caesura/><lb n="10"/> pauṣpaṃ bāṇam ṛjūkaroti niyataṃ saṃmīlitaikekṣaṇaḥ || 35.23 ||<lb n="11"/></l>
         </lg>
         <p xml:id="p440_l11" n="440,11">bodhisattva uvāca | alam alaṃ bhaginya ebhir asatpralāpaiḥ | na khalu mama saṃvigne <lb n="12"/> manasi saliladhārā iva hutabhuji śṛṅgārakathāḥ samavakāśam adhunā labhante | <lb n="13"/></p>
@@ -7492,7 +7498,7 @@
             <l>tūṇīre niyatam iṣūn nidhāya pauṣpān<caesura/><lb n="18"/> savrīḍaṃ dhanur avatāritaṃ smareṇa || 35.25 ||<lb n="19"/></l>
           </lg>
         </lg>
-        <p xml:id="p440_l19" n="440,19">atha bodhisattvas tatra pramadavane ratim alabhamāno 'stam upeyuṣi savitari rathavara<lb n="20" break="no"/>m adhiruhya tāś cāṅganā bhavanam ājagmuḥ | tato bodhisattvaḥ śṛṅgārakathām avamanya<lb n="21" break="no"/>mānaḥ śayanatale viniviśya jarāmaraṇarogān eva manasi nidhāya cintāparo <pb n="441"/> babhūva | tataḥ śuddhāvāsais tasya mahātmanaḥ saṃvejanāya śayanapālikānāṃ sadya eva <lb n="2"/> nidrāvaktavyatā kriyate sma | tatra ca kāsāṃcid aviralaśabdaśvāsavaśaprakāśadaśa<lb n="3" break="no"/>nāni vigalitalālālavavyāptaparyantāni vadanāny abhūvan | anyāsāṃ ca kuṭṭima<lb n="4" break="no"/>talaparyastāni praśithilavigalitadukūlatayā pravyaktorūṇi payodharoparivyava<lb n="5" break="no"/>kīrṇahārāṇi vikṣiptaviṣamabhujalatāni mṛtānām iva śarīrāṇy āsan | aparā ca <lb n="6"/> murajapuṣkaraviniveśitadviguṇabāhūpadhānavinihitānanā viṣṭarād vinipatya tathaiva <lb n="7"/> śiśye | kasyāścin nidrāpahṛtāṅguliyatnāt karād adharaviśliṣṭaprathamarandhraḥ pramadānaya<lb n="8" break="no"/>natārakānīlo vaṃśaḥ papāta | dviradaviloḍitānām iva kamalinīnāṃ vividhāvasthaṃ <lb n="9"/> tāsāṃ ca rūpam ālokya hasitam iva yaṣṭipradīpaiḥ | atha bodhisattvas tāsāṃ yuvatīnāṃ <lb n="10"/> nindāṃ kṛtvābhyutthāya ca niṣkramya cchandakam utthāpyovāca | <lb n="11"/></p>
+        <p xml:id="p440_l19" n="440,19">atha bodhisattvas tatra pramadavane ratim alabhamāno 'stam upeyuṣi savitari rathavara<lb n="20" break="no"/>m adhiruhya tāś cāṅganā bhavanam ājagmuḥ | tato bodhisattvaḥ śṛṅgārakathām avamanya<lb n="21" break="no"/>mānaḥ śayanatale viniviśya jarāmaraṇarogān eva manasi nidhāya cintāparo <pb n="441"/> babhūva | tataḥ śuddhāvāsais tasya mahātmanaḥ saṃvejanāya śayanapālikānāṃ sadya eva <lb n="2"/> nidrāvaktavyatā kriyate sma | tatra ca kāsāṃcid aviralaśabdaśvāsavaśaprakāśadaśa<lb n="3" break="no"/>nāni vigalitalālālavavyāptaparyantāni vadanāny abhūvan | anyāsāṃ ca kuṭṭima<lb n="4" break="no"/>talaparyastāni praśithilavigalitadukūlatayā pravyaktorūṇi payodharopari<supplied> </supplied>vyava<lb n="5" break="no"/>kīrṇahārāṇi vikṣiptaviṣamabhujalatāni mṛtānām iva śarīrāṇy āsan | aparā ca <lb n="6"/> murajapuṣkaraviniveśitadviguṇabāhūpadhānavinihitānanā viṣṭarād vinipatya tathaiva <lb n="7"/> śiśye | kasyāścin nidrāpahṛtāṅguliyatnāt karād adharaviśliṣṭaprathamarandhraḥ pramadānaya<lb n="8" break="no"/>natārakānīlo vaṃśaḥ papāta | dviradaviloḍitānām iva kamalinīnāṃ vividhāvasthaṃ <lb n="9"/> tāsāṃ ca rūpam ālokya hasitam iva yaṣṭipradīpaiḥ | atha bodhisattvas tāsāṃ yuvatīnāṃ <lb n="10"/> nindāṃ kṛtvābhyutthāya ca niṣkramya cchandakam utthāpyovāca | <lb n="11"/></p>
         <lg xml:id="p441_l11" n="441,11">
           <l>imaṃ samuttartumanā bhavārṇavaṃ<caesura/><lb n="12"/> tapovanaṃ gantum ahaṃ samudyataḥ |<lb n="13"/></l>
           <l>atas tvam asmadvyavasāyasiddhaye<caesura/><lb n="14"/> mahājavaṃ kanthakam aśvam ānaya || 35.26 ||<lb n="15"/></l>
@@ -7518,22 +7524,28 @@
           <l>kīdṛśo bhavatāṃ dharmaḥ kathaṃ vā (so) 'dhigamyate |<lb n="17"/></l>
           <l>tattvaṃ me draṣṭukāmāya vaktum arhati sattamaḥ || 35.30 ||<lb n="18"/></l>
         </lg>
-        <p xml:id="p442_l18" n="442,18">arāḍa uvāca | śrotum arhati mahābhāga iti | prakṛtivikārayor janmajarāmṛtyava<lb n="19" break="no"/>s tat sattvam ity abhihitam | prakṛtiś ca pañca mahābhūtāny ahaṃkāro<supplied> </supplied>(buddhir a)'vyaktaṃ <lb n="20"/> ceti | vikāraś cendriyāṇi tadarthāś ca pāṇipādavākpāyūpasthaṃ mana ity asya kṣetraṃ <lb n="21"/> vijānāti | tat kṣetrajña ity abhidhīyate | kṣetrajñaṃ cātmānam avacakṣate tattvavidaḥ | <pb n="443"/> yac cotpādāvasānān maraṇadharmātmakaṃ tad vyaktam iti boddhavyam avyaktam etad viparyayā<lb n="2" break="no"/>d iti | ajñānaṃ karma tṛṣṇā ca saṃsārahetavo vijñeyāḥ | tritaye cāvasthito <lb n="3"/> jantur na sattvam atikramya vartate | vipratyayāhaṃkārasaṃdehābhisaṃplavāviśeṣānupāya<lb n="4" break="no"/>saṅgābhyavapātāḥ | vipratyayo nāma viparītapravartanam | aham abhidadhāmy ahaṃ vedmī<lb n="5" break="no"/>ty evamādy ahaṃkāraḥ | yas tv asaṃdigdhān api bhāvān mṛtpiṇḍavad ekībhāvena paśyati sa <lb n="6"/> saṃdeha iti mantavyaḥ | ya eva cāhaṃ tāny evāmūni manobuddhikarmāṇi yaś caiṣa gaṇaḥ <lb n="7"/> so 'ham ity abhisaṃplavam udāharanti | aviśeṣaḥ punaḥ pratibuddhāpratibuddhayor aviśeṣa<lb n="8" break="no"/>jñatā prakṛtīnāṃ ca so 'viśeṣa iti boddhavyaḥ | svāhākāravaṣaṭkāraprokṣaṇābhyukṣa<lb n="9" break="no"/>ṇādayo hy anupāya iti boddhavyaḥ | yatra vastuni saktim upety amedhā manovāgbuddhi<lb n="10" break="no"/>karmabhiḥ so 'bhiṣvaṅga ity abhidhīyate | mamedam asyāham iti yad duḥkhaṃ manyate so <lb n="11"/> 'bhyavapātaḥ prāṇināṃ saṃsārahetuḥ | ālasyaṃ nāma tamo moho mṛtyujanmanī <lb n="12"/> mahāmohaḥ kāma iti saṃjñitaḥ | tāmisraṃ ca krodha ity avagamyatām | viṣādaḥ <lb n="13"/> punar andhatāmisram abhidhīyate | anayāvidyayā pañcaparvayā bāliśo baddhamanā jā<lb n="14" break="no"/>tyādau mahati duḥkhe punaḥ punar āvartate | tatra cāhaṃ draṣṭā śrotā mantā kāryakāraṇaṃ <lb n="15"/> cety evam avagamya saṃsāre paribhramati | ebhiś ca hetubhir janmasrotaḥpravṛttir dṛṣṭā hetva<lb n="16" break="no"/>bhāvāj janmābhāva iti | tatra ca mokṣakāmaḥ pratibuddhāpratibuddhau vyaktāvyakte ca <lb n="17"/> jānīyāt | etac catuṣṭayam avagamya kṣetrajñaḥ sarvaduḥkhanirmuktaḥ padam akṣaram avāpno<lb n="18" break="no"/>tīti | <lb n="19"/></p>
+        <p xml:id="p442_l18" n="442,18">arāḍa uvāca | śrotum arhati mahābhāga iti | prakṛtivikārayor janmajarāmṛtyava<lb n="19" break="no"/>s tat sattvam ity abhihitam | prakṛtiś ca pañca mahābhūtāny ahaṃkāro<supplied> </supplied>(buddhir a)'vyaktaṃ <lb n="20"/> ceti | vikā<choice>
+            <sic>ra</sic>
+            <corr>rā</corr>
+          </choice>ś cendriyāṇi tadarthāś ca pāṇipādavākpāyūpasthaṃ mana iti <supplied>|</supplied> asya kṣetraṃ <lb n="21"/> vijānāti <del>|</del> tat kṣetrajña ity abhidhīyate | kṣetrajñaṃ cātmānam avacakṣate tattvavidaḥ | <pb n="443"/> yac cotpādāvasānān maraṇadharmātmakaṃ tad vyaktam iti boddhavyam avyaktam etad viparyayā<lb n="2" break="no"/>d iti | ajñānaṃ karma tṛṣṇā ca saṃsārahetavo vijñeyāḥ | tritaye cāvasthito <lb n="3"/> jantur na sattvam atikramya vartate | vipratyayāhaṃkārasaṃdehābhisaṃplavāviśeṣānupāya<lb n="4" break="no"/>saṅgābhyavapātāḥ | <supplied>tatra</supplied> vipratyayo nāma viparītapravartanam | aham abhidadhāmy ahaṃ vedmī<lb n="5" break="no"/>ty evamādy ahaṃkāraḥ | yas tv asaṃdigdhān api bhāvān mṛtpiṇḍavad ekībhāvena paśyati sa <lb n="6"/> saṃdeha iti mantavyaḥ | ya eva cāhaṃ tāny evāmūni manobuddhikarmāṇi yaś caiṣa gaṇaḥ <lb n="7"/> so 'ham ity abhisaṃplavam udāharanti | aviśeṣaḥ punaḥ pratibuddhāpratibuddhayor aviśeṣa<lb n="8" break="no"/>jñatā prakṛtīnāṃ ca so 'viśeṣa iti boddhavyaḥ | svāhākāravaṣaṭkāraprokṣaṇābhyukṣa<lb n="9" break="no"/>ṇādayo hy anupāya iti boddha<choice>
+            <sic>vya</sic>
+            <corr>vyā</corr>
+          </choice>ḥ | yatra vastuni saktim upety amedhā manovāgbuddhi<lb n="10" break="no"/>karmabhiḥ so 'bhiṣvaṅga ity abhidhīyate | mamedam asyāham iti yad duḥkhaṃ manyate so <lb n="11"/> 'bhyavapātaḥ prāṇināṃ saṃsārahetuḥ | ālasyaṃ nāma tamo moho mṛtyujanmanī <lb n="12"/> mahāmohaḥ kāma iti saṃjñitaḥ | tāmisraṃ ca krodha ity avagamyatām | viṣādaḥ <lb n="13"/> punar andhatāmisram abhidhīyate | anayāvidyayā pañcaparvayā bāliśo baddhamanā jā<lb n="14" break="no"/>tyādau mahati duḥkhe punaḥ punar āvartate | tatra cāhaṃ draṣṭā śrotā mantā kāryakāraṇaṃ <lb n="15"/> cety evam avagamya saṃsāre paribhramati | ebhiś ca hetubhir janmasrotaḥpravṛttir dṛṣṭā hetva<lb n="16" break="no"/>bhāvāj janmābhāva iti | tatra ca mokṣakāmaḥ pratibuddhāpratibuddhau vyaktāvyakte ca <lb n="17"/> jānīyāt | etac catuṣṭayam avagamya kṣetrajñaḥ sarvaduḥkhanirmuktaḥ padam akṣaram avāpno<lb n="18" break="no"/>tīti | <lb n="19"/></p>
         <lg xml:id="p443_l19" n="443,19">
           <l>tyaktvādito bhavanabandhanam ādibījam<caesura/><lb n="20"/> ādāya liṅgam apavṛttasukhābhilāṣaḥ |<lb n="21"/></l>
           <l>saṃtoṣavān padam anuttamam āptukāmaḥ<caesura/><lb n="22"/> śīlaṃ viśuddham upagṛhya vased vanānte || 35.31 ||<pb n="444"/></l>
         </lg>
-        <p xml:id="p444_l1" n="444,1">paścāc ca rāgavairāgyaprabhave bhayakṣeme viditvā nigṛhya sarvendriyagrāmaṃ manaḥśama<lb n="2" break="no"/>m ālambya tataḥ kāmebhyo viviktaṃ vyāpādādibhyaś ca vivekajaṃ prathamaṃ dhyānaṃ savi<lb n="3" break="no"/>tarkam āpnoti | sa caivaṃvidhena kāmadveṣavigarhiṇā śamenānvito brahmalokam adhi<lb n="4" break="no"/>gacchati | tāṃś ca vitarkān manaḥsaṃkṣobhakarān avetya tadvirahitaṃ prītisukhātmakaṃ dvi<lb n="5" break="no"/>tīyaṃ dhyānam āsādayati | tayā ca prītyā hriyamāṇamanā deveṣv ābhāsvareṣūpapa<lb n="6" break="no"/>dyate | yaḥ punas tasmāt prītisukhāc cittam uccālayati sa tṛtīyaṃ sukhaprītivirahitaṃ <lb n="7"/> dhyānam āpnoti | tat tṛtīyadhyānanimagnamanāś ca śubhakṛtsneṣv amareṣu janma pratilabhate | <lb n="8"/> tādṛśaṃ ca sukham āsādya yo vyapekṣāṃ karoti sa caturthaṃ sukhaduḥkhavirahitaṃ dhyāna<lb n="9" break="no"/>m upalabhate | tac ca dīrghatvād āyuṣaḥ kecin muktim evādhyavasyanti | kasmāt | su<lb n="10" break="no"/>khaduḥkhavicchedāc cetasaś cāvyāpārāt | asya ca dhyānasya bṛhatphalair devaiḥ sāmānyaṃ <lb n="11"/> phalam ācakṣate vidvāṃsaḥ | tasmāc ca samādher vyutthitaḥ śarīriṇāṃ doṣān ālokya <lb n="12"/> śarīravinivṛttihetor jñānam adhigacchati | tad api ca dhyānam apahāya viśeṣakāṅkṣī <lb n="13"/> rūpād api virajyate | yāni cāsmin khāni śarīre vidyante tāny ādau buddhyā samava<lb n="14" break="no"/>lokayaṃs tato ghaneṣv api dravyeṣv ākāśādhimuktim utpādayati | ākāśagataṃ cā<lb n="15" break="no"/>tmānam abhisaṃkṣipyānantam ākāśam ālokayan viśeṣād adhigamād ātmakauśalād ātmā<lb n="16" break="no"/>nam ātmani saṃkṣipya kiṃcin nāstīty ākiṃcanya iti saṃjñām upagataḥ śarīravirahā<lb n="17" break="no"/>n mukta ity abhidhīyate | bodhisattva uvāca | <lb n="18"/></p>
+        <p xml:id="p444_l1" n="444,1">paścāc ca rāgavairāgyaprabhave bhayakṣeme viditvā nigṛhya sarvendriyagrāmaṃ manaḥśama<lb n="2" break="no"/>m ālambya tataḥ kāmebhyo viviktaṃ vyāpādādibhyaś ca vivekajaṃ prathamaṃ dhyānaṃ savi<lb n="3" break="no"/>tarkam āpnoti | sa caivaṃvidhena kāmadveṣavigarhiṇā śamenānvito brahmalokam adhi<lb n="4" break="no"/>gacchati | tāṃś ca vitarkān manaḥsaṃkṣobhakarān avetya tadvirahitaṃ prītisukhātmakaṃ dvi<lb n="5" break="no"/>tīyaṃ dhyānam āsādayati | tayā ca prītyā hriyamāṇamanā deveṣv ābhāsvareṣūpapa<lb n="6" break="no"/>dyate | yaḥ punas tasmāt prītisukhāc cittam uccālayati sa tṛtīyaṃ sukha<supplied>ṃ </supplied>prītivirahitaṃ <lb n="7"/> dhyānam āpnoti | tattṛtīyadhyānanimagnamanāś ca śubhakṛtsneṣv amareṣu janma pratilabhate | <lb n="8"/> tādṛśaṃ ca sukham āsādya yo vyapekṣāṃ karoti sa caturthaṃ sukhaduḥkhavirahitaṃ dhyāna<lb n="9" break="no"/>m upalabhate | tac ca dīrghatvād āyuṣaḥ kecin muktim evādhyavasyanti | kasmāt | su<lb n="10" break="no"/>khaduḥkhavicchedāc cetasaś cāvyāpārāt | asya ca dhyānasya bṛhatphalair devaiḥ sāmānyaṃ <lb n="11"/> phalam ācakṣate vidvāṃsaḥ | tasmāc ca samādher vyutthitaḥ śarīriṇāṃ doṣān ālokya <lb n="12"/> śarīravinivṛttihetor jñānam adhigacchati | tad api ca dhyānam apahāya viśeṣakāṅkṣī <lb n="13"/> rūpād api virajyate | yāni cāsmin khāni śarīre vidyante tāny ādau buddhyā samava<lb n="14" break="no"/>lokayaṃs tato ghaneṣv api dravyeṣv ākāśādhimuktim utpādayati | ākāśagataṃ cā<lb n="15" break="no"/>tmānam abhisaṃkṣipyānantam ākāśam ālokayan viśeṣād adhigamād ātmakauśalād ātmā<lb n="16" break="no"/>nam ātmani saṃkṣipya kiṃcin nāstīty ākiṃcanya iti saṃjñām upagataḥ śarīravirahā<lb n="17" break="no"/>n mukta ity abhidhīyate | bodhisattva uvāca | <lb n="18"/></p>
         <lg xml:id="p444_l18" n="444,18">
           <l>yadi cetayitāsty eva kuto muktir bhaviṣyati |<lb n="19"/></l>
           <l>tasmin sati pravartante kuśalākuśalakriyāḥ || 35.32 ||<lb n="20"/></l>
         </lg>
-        <p xml:id="p444_l20" n="444,20">yathā ca salilabhūmivirahān na bījaṃ kenacit pravirūḍham ālokitaṃ tatpratyayāc ca dṛṣṭaṃ <lb n="21"/> virohad evam ātmāpi gṛhītavyaḥ | karmājñānatṛṣṇātyāgāc ca yo niścīyate mokṣaḥ <lb n="22"/> sati cātmani tatparityāgaṃ nopalabhāmahe | tad aparityāgāc ca kuto mokṣa iti | <pb n="445"/> ahaṃkāraparityāgaś ca saty ātmani kuto bhavet | sati cāhaṃkāre sthitam evedaṃ <lb n="2"/> janmasrotasīty abhidhāya <lb n="3"/></p>
+        <p xml:id="p444_l20" n="444,20">yathā ca salilabhūmivirahān na bījaṃ kenacit pravirūḍham ālokitaṃ tatpratyayāc ca dṛṣṭaṃ <lb n="21"/> virohad evam ātmāpi gṛhītavyaḥ | karmājñānatṛṣṇātyāgāc ca yo niścīyate mokṣaḥ <lb n="22"/> sati cātmani tatparityāgaṃ nopalabhāmahe | tadaparityāgāc ca kuto mokṣa iti | <pb n="445"/> ahaṃkāraparityāgaś ca saty ātmani kuto bhavet | sati cāhaṃkāre sthitam evedaṃ <lb n="2"/> janmasrotasīty abhidhāya <lb n="3"/></p>
         <lg xml:id="p445_l3" n="445,3">
           <l>arāḍasyāśramāt tasmān niṣkramya sa mahāmatiḥ |<lb n="4"/></l>
           <l>tapobhir duṣkarais tīvraiḥ śoṣayām āsa vigraham || 35.33 ||<lb n="5"/></l>
         </lg>
-        <p xml:id="p445_l5" n="445,5">nānena tapasā tattvādhigamo bhavatīti ca matvotthāya paridurbalaśarīro bodhisattvo <lb n="6"/> nairañjanāyāṃ sariti snātvā sunandāpratipāditaṃ piṇḍam abhyavahṛtya kālena bhujaga<lb n="7" break="no"/>rājenābhiṣṭutaḥ | <lb n="8"/></p>
+        <p xml:id="p445_l5" n="445,5">nānena tapasā tattvādhigamo bhavatīti ca matvotthāya paridurbalaśarīro bodhisattvo <lb n="6"/> nairañjanāyāṃ sariti snātvā <del>su</del>nandāpratipāditaṃ piṇḍam abhyavahṛtya kālena bhujaga<lb n="7" break="no"/>rājenābhiṣṭutaḥ | <lb n="8"/></p>
         <lg type="group" n="445,8" xml:id="p445_l8">
           <lg>
             <l>sa cāṣapaṅktyātatanīlapakṣayā<caesura/><lb n="9"/> parītadehaḥ paripāṭalāṅgayā |<lb n="10"/></l>
@@ -7549,7 +7561,10 @@
           </lg>
           <lg>
             <l>jighrantī pura(ta)s tasya mālatīkusumaṃ navam |<lb n="17"/></l>
-            <l>kācin nyamīlayat kiṃcid dṛṣṭim ālolatārakām || 35.37 ||<lb n="18"/></l>
+            <l>kācin nyamīlayat <choice>
+                <sic>ki</sic>
+                <corr>kā</corr>
+              </choice>ṃcid dṛṣṭim ālolatārakām || 35.37 ||<lb n="18"/></l>
           </lg>
           <lg>
             <l>sakhīkarṇe 'bhidhāyānyā kimapi smitapūrvakam |<lb n="19"/></l>
@@ -7568,7 +7583,10 @@
             <l>gṛhidharmam abādhinaṃ mahāntaṃ<caesura/><lb n="8"/> nu vihāya kim anyad asti puṇyam || 35.41 ||<lb n="9"/></l>
           </lg>
           <lg>
-            <l>tvadabhigamasamutsukāsu dhīman<caesura/><lb n="10"/> kim iyam adayitā manoharāsv apīti |<lb n="11"/></l>
+            <l>tvada<choice>
+                <sic>bhi</sic>
+                <corr>dhi</corr>
+              </choice>gamasamutsukāsu dhīman<caesura/><lb n="10"/> kim iyam adayitā manoharāsv apīti |<lb n="11"/></l>
             <l>mukhalavadantī kāminī kāmukāṃ<caesura/><lb n="12"/> vadanakamalāni nakhena khaṇḍayantī || 35.42 ||<lb n="13"/></l>
           </lg>
         </lg>
@@ -7587,7 +7605,10 @@
             <l>vikasatkesaravyūho babhūvotpalaśekharaḥ || 35.45 ||<pb n="447"/></l>
           </lg>
           <lg>
-            <l>daṃṣṭrādhareṇa cānyena vidyudāpiṅgalabhruvā |<lb n="2"/></l>
+            <l>daṃṣṭrādhareṇa cānyena vidyudāpiṅgala<choice>
+                <sic>bhruvā</sic>
+                <corr>tviṣā</corr>
+              </choice> |<lb n="2"/></l>
             <l>kṣiptāny ayoguḍoṣṇāni puṣpāṇi babhūvuḥ kṣaṇāt || 35.46 ||<lb n="3"/></l>
           </lg>
           <lg>
@@ -7603,14 +7624,20 @@
         <lg type="group" n="447,10" xml:id="p447_l10">
           <lg>
             <l>ātmanaś cet sukhād duḥkhāt puṇyaṃ pāpaṃ prasūyate |<lb n="11"/></l>
-            <l>kathaṃ na bhadratā nityaṃ karmābhāve ca dehinām || 35.49 ||<lb n="12"/></l>
+            <l>kathaṃ na bhadratā nityaṃ <choice>
+                <sic>ka</sic>
+                <corr>dha</corr>
+              </choice>rmābhāve ca dehinām || 35.49 ||<lb n="12"/></l>
           </lg>
           <lg>
             <l>rūpasaubhāgyabhāgyādibhedaḥ katham iheṣyate |<lb n="13"/></l>
             <l>yadi pūrvakṛtaṃ nāsti katham atra śubhāśubhau || 35.50 ||<lb n="14"/></l>
           </lg>
           <lg>
-            <l>karmaṇāṃ hetukaṃ karma saṃsārādiṃ na kalpayet |<lb n="15"/></l>
+            <l>karmaṇāṃ hetukaṃ karma <choice>
+                <sic>saṃ</sic>
+                <corr>cet </corr>
+              </choice>sārādi<del>ṃ</del> na kalpayet |<lb n="15"/></l>
             <l>ahetukaṃ jagat syāc cet kaḥ karmasvakatāṃ vadet || 35.51 ||<lb n="16"/></l>
           </lg>
           <lg>
