@@ -192,14 +192,20 @@
         },
         {
             "type": "field",
+            "label": "Edition PDFs",
+            "inline_text": null,
+            "content_html": "<ul>\n<li><a href=\"https://archive.org/details/haribhatta_jatakamala_2019_edition_only/page/n1/mode/2up\">Text of Straube 2019 on Archive</a></li>\n<li><a href=\"https://archive.org/details/haribhattainnepaltenlegendsfromhisjatakamalaanonymoussakyasirphajatakamichaelhahn_280_t\">Hahn 2007 (Editio Minor; legends 2, 4, 5, 6, 11, 12, 19, 20, 22, 32) on Archive</a></li>\n<li><a href=\"https://www.academia.edu/5692600/Haribhatta_and_Gopadatta_2nd_ed_Tokyo_1992\">Hahn 1977 (2nd ed. 1992; legends 2, 4, 5, 6)  on Academia</a></li>\n<li><a href=\"https://www.academia.edu/5590821/A103_Demoto_Hahn_Beitr%C3%A4ge_zur_%C3%9Cberlieferung_des_Syamajataka_FS_Schlingloff\">Demoto &amp; Hahn 2010 (legend 14, Śyāma) on Academia</a></li>\n</ul>\n"
+        },
+        {
+            "type": "field",
             "label": "Extent",
             "inline_text": null,
-            "content_html": "<ul>\n<li>The complete work is not extant. Of its 35 legends, about 80% of the text survives in Sanskrit (per the edition's introduction, p. 27).</li>\n<li>Six legends (10, 13, 15, 17, 21, 31) are lost in Sanskrit and survive only in Tibetan translation; they are not in the edition's Sanskrit text.</li>\n<li>Eleven more (9, 14, 16, 18, 19, 25, 27, 28, 30, 33, 35) are preserved only in part, mostly because folios of manuscript B are missing.</li>\n<li>The edition contains the complete surviving Sanskrit text, with a separate section of variant readings and comments (pp. 449–569), which is not included here.</li>\n<li>The text consists of 1,576 numbered stanzas plus prose, on edition pp. 41–448.</li>\n</ul>\n"
+            "content_html": "<ul>\n<li>The complete work is not extant. Of its 35 legends, about 80% of the text survives in Sanskrit (per the edition's introduction, p. 27).</li>\n<li>Six legends (10, 13, 15, 17, 21, 31) are lost in Sanskrit and survive only in Tibetan translation; they are not in the edition's Sanskrit text.</li>\n<li>Eleven more (9, 14, 16, 18, 19, 25, 27, 28, 30, 33, 35) are preserved only in part, mostly because folios of manuscript B are missing.</li>\n<li>The edition contains the complete surviving Sanskrit text, with a separate section of variant readings and comments (pp. 449–569), which is not included here.</li>\n<li>The edition preserves 1,576 numbered stanzas plus prose (of about 2,023 stanzas in the complete work, as counted from the Tibetan), on edition pp. 41–448.</li>\n</ul>\n"
         },
         {
             "type": "field",
             "label": "File Size (KB)",
-            "inline_text": "449",
+            "inline_text": "475",
             "content_html": ""
         },
         {
@@ -218,7 +224,7 @@
             "type": "field",
             "label": "Genres",
             "inline_text": null,
-            "content_html": "<ul>\n<li>Kāvya</li>\n<li>Bauddha</li>\n</ul>\n"
+            "content_html": "<ul>\n<li>Kāvya</li>\n<li>Campū</li>\n<li>Bauddha</li>\n</ul>\n"
         },
         {
             "type": "field",
@@ -235,13 +241,13 @@
         {
             "type": "field",
             "label": "Source File License",
-            "inline_text": "CC BY-SA 4.0",
+            "inline_text": "CC BY-NC-SA 4.0",
             "content_html": ""
         },
         {
             "type": "field",
             "label": "HANSEL License",
-            "inline_text": "CC BY-SA 4.0",
+            "inline_text": "CC BY-NC-SA 4.0",
             "content_html": ""
         },
         {
@@ -278,7 +284,7 @@
             "type": "field",
             "label": "Additional Notes",
             "inline_text": null,
-            "content_html": "<ul>\n<li>Ch. 35 improvements from: Straube, M, 2026. \"All aims accomplished: Quest and enlightenment of the Bodhisattva as told in the concluding chapter of Haribhaṭṭa's <em>Jātakamālā</em>.\" <em>Annual Report of the International Research Institute for Advanced Buddhology at Soka University (ARIRIAB)</em> 29: 139–181.</li>\n</ul>\n"
+            "content_html": "<ul>\n<li>Ch. 35 improvements from: Straube, M., 2026. \"All aims accomplished: Quest and enlightenment of the Bodhisattva as told in the concluding chapter of Haribhaṭṭa's <em>Jātakamālā</em>.\" <em>Annual Report of the International Research Institute for Advanced Buddhology at Soka University (ARIRIAB)</em> 29: 139–181.</li>\n</ul>\n"
         },
         {
             "type": "field",
@@ -295,7 +301,7 @@
         {
             "type": "field",
             "label": "Metadata Last Updated",
-            "inline_text": "2026-12-06",
+            "inline_text": "2026-12-07",
             "content_html": ""
         },
         {
@@ -451,5 +457,14 @@
     "has_corrections": true,
     "no_line_numbers": false,
     "drama": false,
-    "has_chaya": false
+    "has_chaya": false,
+    "pdf_page_mapping": {
+        "url": "https://archive.org/details/haribhatta_jatakamala_2019_edition_only/page/n1/mode/2up",
+        "offsets": [
+            [
+                41,
+                13
+            ]
+        ]
+    }
 }
