@@ -69,8 +69,8 @@ Symbols found in printed editions should be interpreted into one of these patter
 
 ## Validation workflow
 
-- TEI view: run `make` (or `make compare`) in `utils/validation/xml/` to execute RELAX NG and Schematron checks across `texts/project_editions/xml`.
-- Plain-text view: validate structure with `utils/validation/txt/validate.py -s` and optionally profile content with `-c` (n-gram analysis).
+- TEI view: `make validate-xml` (or `make` / `make compare` in `utils/validation/xml/`) runs the RELAX NG and Schematron checks across `texts/project_editions/xml`.
+- Plain-text view: `make validate-txt` checks every txt's structure (`utils/validation/txt/validate.py -s`) and profiles its content (`-c`, n-gram analysis, reported but never failing).
 - Round trip: `make roundtrip` (see below).
 
 ## Round trip

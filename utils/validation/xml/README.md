@@ -46,7 +46,7 @@ The repo's `requirements.txt` includes `jingtrang` and `saxonche`, which provide
 
 ## Validating
 
-From this directory (or `make validate` / `make validate-tei-all` from the repo root):
+From this directory (or `make validate-xml` / `make validate-tei-all` from the repo root):
 
 ```sh
 make validate                                       # Homebrew engines

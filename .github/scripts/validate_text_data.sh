@@ -14,8 +14,10 @@ echo "VALIDATION_SCRIPT: $VALIDATION_SCRIPT"
 
 echo "Running validation script with -s structure option"
 
+# A structure failure in any file fails the run (after every file is checked).
+structure_failures=()
 for file in "$TEXT_DATA_DIR"/*.txt; do
-    python "$VALIDATION_SCRIPT" -i "$file" -s
+    python "$VALIDATION_SCRIPT" -i "$file" -s || structure_failures+=("$(basename "$file")")
 done
 
 echo "Running validation script with -c content option (allow fail)"
@@ -26,6 +28,9 @@ done
 
 echo "Checking that generated files all exist..."
 errors=()
+for f in "${structure_failures[@]}"; do
+  errors+=("Structure validation failed for $f (see above).")
+done
 
 # Check for stranded TXT files
 for txt_file in "$TEXT_DATA_DIR"/*.txt; do
@@ -52,4 +57,4 @@ if [ ${#errors[@]} -ne 0 ]; then
   exit 1
 fi
 
-echo "All text files have corresponding XML files."
+echo "All text files have valid structure and corresponding XML files."
