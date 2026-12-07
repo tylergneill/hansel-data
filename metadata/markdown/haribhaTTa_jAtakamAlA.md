@@ -29,13 +29,23 @@ Straube 2019
 - Series Part: 2
 - Note: The text of ch. 35 was slightly improved by the editor in a 2026 article in ARIRIAB.
 
+# Edition PDFs
+
+- [Text of Straube 2019 on Archive](https://archive.org/details/haribhatta_jatakamala_2019_edition_only/page/n1/mode/2up)
+- [Hahn 2007 (Editio Minor; legends 2, 4, 5, 6, 11, 12, 19, 20, 22, 32) on Archive](https://archive.org/details/haribhattainnepaltenlegendsfromhisjatakamalaanonymoussakyasirphajatakamichaelhahn_280_t)
+- [Hahn 1977 (2nd ed. 1992; legends 2, 4, 5, 6)  on Academia](https://www.academia.edu/5692600/Haribhatta_and_Gopadatta_2nd_ed_Tokyo_1992)
+- [Demoto & Hahn 2010 (legend 14, Śyāma) on Academia](https://www.academia.edu/5590821/A103_Demoto_Hahn_Beitr%C3%A4ge_zur_%C3%9Cberlieferung_des_Syamajataka_FS_Schlingloff)
+
+# PDF Page Offset
+
+- 41 → 13
+
 # Extent
 
-- The complete work is not extant. Of its 35 legends, about 80% of the text survives in Sanskrit (per the edition's introduction, p. 27).
-- Six legends (10, 13, 15, 17, 21, 31) are lost in Sanskrit and survive only in Tibetan translation; they are not in the edition's Sanskrit text.
-- Eleven more (9, 14, 16, 18, 19, 25, 27, 28, 30, 33, 35) are preserved only in part, mostly because folios of manuscript B are missing.
-- The edition contains the complete surviving Sanskrit text, with a separate section of variant readings and comments (pp. 449–569), which is not included here.
-- The text consists of 1,576 numbered stanzas plus prose, on edition pp. 41–448.
+- The complete work survives only in Tibetan translation (about 2,023 stanzas). Of this, about 80% is extant in Sanskrit (1,576 numbered stanzas plus the accompanying prose).
+- Six legends (10, 13, 15, 17, 21, 31) are lost in Sanskrit and survive only in Tibetan.
+- Eleven more (9, 14, 16, 18, 25, 27, 28, 29, 30, 33, 35) survive in Sanskrit only in part, mostly because folios of manuscript B are missing.
+- The edition contains the complete surviving Sanskrit text on pp. 41–448, followed by variant readings and comments (pp. 449–569), which are not included here.
 
 # File Size (KB)
 
@@ -57,18 +67,18 @@ Prologue (no. 0) and 35 legends (jātaka), each opening with an introductory sta
 | 7  | Śreṣṭhin          | 115    | 43                          | 43                   |
 | 8  | Padmaka           | 127    | 46                          | 40                   |
 | 9  | Brahmadatta       | 139    | 41                          | 26 (1–26)            |
-| 10 | Hitaiṣin          | ––     | 35                          | lost                 |
+| 10 | (Hitaiṣin)        | ––     | 35                          | lost                 |
 | 11 | Mṛga              | 147    | 49                          | 49                   |
 | 12 | Mayūra            | 159    | 84                          | 83                   |
-| 13 | Ṛṣi               | ––     | 45                          | lost                 |
+| 13 | (Ṛṣi)             | ––     | 45                          | lost                 |
 | 14 | Śyāma             | 181    | 57                          | 43 (to 44)           |
-| 15 | Ṛṣipañcaka        | ––     | 31                          | lost                 |
+| 15 | (Ṛṣipañcaka)      | ––     | 31                          | lost                 |
 | 16 | Kāśisundara       | 193    | 38                          | 17 (to 18)           |
-| 17 | Tāpasa            | ––     | 27                          | lost                 |
+| 17 | (Tāpasa)          | ––     | 27                          | lost                 |
 | 18 | Priyapiṇḍa        | 199    | 83                          | 16 (from 67)         |
 | 19 | Hastin            | 205    | 43                          | 43                   |
 | 20 | Candra            | 217    | 66                          | 66                   |
-| 21 | Dardara           | ––     | 27                          | lost                 |
+| 21 | (Dardara)         | ––     | 27                          | lost                 |
 | 22 | Mṛga              | 233    | 76                          | 76                   |
 | 23 | Kanakavarman      | 249    | 90                          | 89                   |
 | 24 | Mūlika            | 273    | 32                          | 32                   |
