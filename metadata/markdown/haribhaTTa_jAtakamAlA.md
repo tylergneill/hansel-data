@@ -39,7 +39,7 @@ Straube 2019
 
 # File Size (KB)
 
-449
+475
 
 # Structure
 
@@ -95,6 +95,7 @@ Haribhaṭṭa's Jātakamālā ("Garland of Birth Stories") retells 35 former li
 # Genres
 
 - Kāvya
+- Campū
 - Bauddha
 
 # Translations
@@ -108,11 +109,11 @@ Personal collection of M. Straube.
 
 # Source File License
 
-CC BY-SA 4.0
+CC BY-NC-SA 4.0
 
 # HANSEL License
 
-CC BY-SA 4.0
+CC BY-NC-SA 4.0
 
 # Contributors
 
@@ -139,7 +140,7 @@ Roman-like (ity evam, not ityevam)
 
 # Additional Notes
 
-- Ch. 35 improvements from: Straube, M, 2026. "All aims accomplished: Quest and enlightenment of the Bodhisattva as told in the concluding chapter of Haribhaṭṭa's *Jātakamālā*." *Annual Report of the International Research Institute for Advanced Buddhology at Soka University (ARIRIAB)* 29: 139–181.
+- Ch. 35 improvements from: Straube, M., 2026. "All aims accomplished: Quest and enlightenment of the Bodhisattva as told in the concluding chapter of Haribhaṭṭa's *Jātakamālā*." *Annual Report of the International Research Institute for Advanced Buddhology at Soka University (ARIRIAB)* 29: 139–181.
 
 # Original Submission Last Updated
 
@@ -149,6 +150,6 @@ Roman-like (ity evam, not ityevam)
 
 2026-12-06
 
-# Metadata Last Updated 
+# Metadata Last Updated
 
-2026-12-06
+2026-12-07
