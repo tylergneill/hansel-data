@@ -10,7 +10,7 @@ Ratnāvalī
 
 Nāgārjuna
 
-# Pandit Author IDs
+# Pandit Author ID
 
 85097
 

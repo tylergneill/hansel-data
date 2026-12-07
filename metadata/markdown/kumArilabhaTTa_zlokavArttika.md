@@ -10,7 +10,7 @@
 
 Kumārila Bhaṭṭa
 
-# Pandit Author IDs
+# Pandit Author ID
 
 85206
 

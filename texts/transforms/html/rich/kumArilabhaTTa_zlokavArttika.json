@@ -149,7 +149,7 @@
         },
         {
             "type": "field",
-            "label": "Pandit Author IDs",
+            "label": "Pandit Author ID",
             "inline_text": "85206",
             "content_html": ""
         },

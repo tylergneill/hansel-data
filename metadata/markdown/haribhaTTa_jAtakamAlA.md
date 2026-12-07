@@ -10,7 +10,7 @@ Jātakamālā
 
 Haribhaṭṭa
 
-# Pandit Author IDs
+# Pandit Author ID
 
 117111
 
