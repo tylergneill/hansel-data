@@ -4,7 +4,8 @@ Validation checks for parsed metadata records.
 Each check function takes (filename, record) and returns a list of warning
 strings (empty list = no issues). jsonify_metadata.py prints every problem
 it finds and then exits with an error, so any problem halts the pipeline.
-Hidden texts are skipped.
+Hidden texts get only the checks in _HIDDEN_CHECKS (currently File Size),
+so they are already right when unhidden.
 """
 
 import re
@@ -113,8 +114,14 @@ _CHECKS = [
 ]
 
 
-def validate_record(filename, record):
+# checks that also apply to hidden texts
+_HIDDEN_CHECKS = [
+    _check_file_size,
+]
+
+
+def validate_record(filename, record, hidden=False):
     warnings = []
-    for check in _CHECKS:
+    for check in (_HIDDEN_CHECKS if hidden else _CHECKS):
         warnings.extend(check(filename, record))
     return warnings
