@@ -1,6 +1,6 @@
-<41>
-
 {0. <prologue>}
+
+<41>
 
 [41,2]
 
@@ -54,9 +54,9 @@ bhagavatas traidhātukopapannānāṃ sattvānāṃ vyasanaparamparāpanodāya s
 praṇidheś caritam anuvarṇyamānam apāstastyānamiddhadoṣair avahitamanobhiḥ śrotṛbhir amṛta-
 m iva pipāsubhir anekasaṃsāraduḥkhakṣayāya samāsvādayitavyam iti ||
 
-<43>
-
 {1. prabhāsajātakam}
+
+<43>
 
 [43,2]
 
@@ -472,11 +472,9 @@ ghaṭamānena dhīmatā prathamam eva dānapāramitāyāṃ yatnaḥ karaṇīy
 
 prabhāsajātakaṃ samāptam ||
 
-<56>
+{2. badaradvīpajātakam}
 
 <57>
-
-{2. badaradvīpajātakam}
 
 [57,2]
 
@@ -797,9 +795,9 @@ bhavitavyam iti ||
 
 badaradvīpajātakaṃ dvitīyam ||
 
-<67>
-
 {3. dharmakāmajātakam}
+
+<67>
 
 [67,2]
 
@@ -1228,11 +1226,9 @@ m iti ||
 
 dharmakāmajātakaṃ tṛtīyam ||
 
-<80>
+{4. śaśajātakam}
 
 <81>
-
-{4. śaśajātakam}
 
 [81,2]
 
@@ -1588,11 +1584,9 @@ n iti buddhe bhagavati prasādaparāyaṇair bhavitavyam iti ||
 
 śaśajātakaṃ caturtham ||
 
-<92>
+{5. candraprabhajātakam}
 
 <93>
-
-{5. candraprabhajātakam}
 
 [93,2]
 
@@ -1936,9 +1930,9 @@ vicintya bodhim icchatānyenāpi tyāgaparāyaṇena sādhunā bhavitavyam iti |
 
 candraprabhajātakaṃ pañcamam ||
 
-<103>
-
 {6. rūpyāvatījātakam}
+
+<103>
 
 [103,2]
 
@@ -2305,11 +2299,9 @@ vastuny apekṣāṃ kuryād iti tyāgijanaprotsāhanāya varṇanīyam iti ||
 
 rūpyāvatījātakaṃ ṣaṣṭham ||
 
-<114>
+{7. śreṣṭhijātakam}
 
 <115>
-
-{7. śreṣṭhijātakam}
 
 [115,2]
 
@@ -2669,11 +2661,9 @@ vicintya buddhe bhagavati paraḥ prasādaḥ karaṇīya iti ||
 
 śreṣṭhijātakaṃ saptamam ||
 
-<126>
+{8. padmakajātakam}
 
 <127>
-
-{8. padmakajātakam}
 
 [127,2]
 
@@ -3004,11 +2994,9 @@ sacetā jano bhaktimān na syād iti ||
 
 padmakajātakam aṣṭamam ||
 
-<138>
+{9. brahmadattajātakam}
 
 <139>
-
-{9. brahmadattajātakam}
 
 [139,2]
 
@@ -3213,11 +3201,9 @@ guṇīkṛtasurabhimāndārakusumamālāsamīpabhrāntabhramaranivaham ātmīya
 sarvathā sanātheyaṃ pṛthivī yasyā bhavān goptā | tad upyantāṃ kṣetrabhūmiṣu sarvabījāni |
 aham adyaivārabhya varṣiṣyā...
 
-<146>
+{11. mṛgajātakam}
 
 <147>
-
-{11. mṛgajātakam}
 
 [147,2]
 
@@ -3593,9 +3579,9 @@ bhavata yūyam iti ||
 
 mṛgajātakaṃ prathamam ||
 
-<159>
-
 {12. mayūrajātakam}
+
+<159>
 
 [159,2]
 
@@ -4290,9 +4276,9 @@ pabhūte śīle bhavadbhir ādaraḥ karaṇīya iti ||
 
 mayūrajātakaṃ dvitīyam ||
 
-<181>
-
 {14. śyāmajātakam}
+
+<181>
 
 [181,2]
 
@@ -4659,11 +4645,9 @@ gatasaṃjñau tat tad vilapyocatuḥ |
 
 atha sa rājā tāv upagṛhya bāṇābhighāta...
 
-<192>
+{16. kāśisundarajātakam}
 
 <193>
-
-{16. kāśisundarajātakam}
 
 [193,2]
 
@@ -4819,9 +4803,9 @@ paripāṇḍukṛśāny aṅgāni darśayitvā tvatsakāśam anupreṣitāsmi |
 
 atha bodhisattvas tasyās tam ātmābhiprāyaṃ vijñā(ya) ...
 
-<199>
-
 {18. priyapiṇḍajātakam}
+
+<199>
 
 [199,2]
 
@@ -4998,11 +4982,9 @@ vicintya yuṣmābhiḥ kṣāntibhāvanayātmaśuddhiḥ karaṇīyeti ||
 
 priyapiṇḍajātakam aṣṭamam ||
 
-<204>
+{19. hastijātakam}
 
 <205>
-
-{19. hastijātakam}
 
 [205,2]
 
@@ -5368,11 +5350,9 @@ m api śaktau kṣamanta eva mahātmāna ity avadhārya kṣamāyām ādaraḥ k
 
 hastijātakaṃ navamam ||
 
-<216>
+{20. candrajātakam}
 
 <217>
-
-{20. candrajātakam}
 
 [217,2]
 
@@ -5863,11 +5843,9 @@ cintya śreyogaveṣibhiḥ kṣāntibalair bhavitavyam iti ||
 
 candrajātakaṃ daśamam ||
 
-<232>
+{22. mṛgajātakam}
 
 <233>
-
-{22. mṛgajātakam}
 
 [233,2]
 
@@ -6411,9 +6389,9 @@ atha bhagavāṃs teṣāṃ bhikṣūṇāṃ purastād idaṃ varṇayitvā pu
 
 mṛgajātakaṃ dvitīyam ||
 
-<249>
-
 {23. kanakavarmajātakam}
+
+<249>
 
 [249,2]
 
@@ -7147,11 +7125,9 @@ m iti ||
 
 kanakavarmajātakaṃ tṛtīyam ||
 
-<272>
+{24. mūlikajātakam}
 
 <273>
-
-{24. mūlikajātakam}
 
 [273,2]
 
@@ -7377,11 +7353,9 @@ kuśalaphalam abhilaṣatā kulaputreṇa glānaparicaryāyāṃ nānādareṇa 
 
 mūlikajātakaṃ caturtham ||
 
-<280>
+{25. kinnarīsudhanajātakam}
 
 <281>
-
-{25. kinnarīsudhanajātakam}
 
 [281,2]
 
@@ -9253,11 +9227,9 @@ svakāt || bhagavāṃś cedaṃ jātakaṃ bhikṣūṇāṃ purastād iti vyā
 
 kinnarīsudhanajātakaṃ pañcamam ||
 
-<332>
+{26. jājvalijātakam}
 
 <333>
-
-{26. jājvalijātakam}
 
 [333,2]
 
@@ -9473,11 +9445,9 @@ prasāda utpādanīya iti ||
 
 jājvalijātakaṃ ṣaṣṭham ||
 
-<340>
+{27. keśavajātakam}
 
 <341>
-
-{27. keśavajātakam}
 
 [341,2]
 
@@ -10243,11 +10213,9 @@ atha tatra kaścit paṭumatir antevāsī bodhisattvam iti saṃrādhayām āsa 
 
 ...
 
-<364>
+{28. padakajātakam}
 
 <365>
-
-{28. padakajātakam}
 
 [365,2]
 
@@ -10336,11 +10304,9 @@ bhagavati na prasādam utpādayed iti ||
 
 padakajātakam aṣṭamam ||
 
-<368>
+{29. nirupamājātakam}
 
 <369>
-
-{29. nirupamājātakam}
 
 [369,2]
 
@@ -10620,9 +10586,9 @@ yuṣmatā vasanaṃ kṣiptam iti | yuvarāja uvāca | śrotum arhati tāta iti
 
 ...
 
-<377>
-
 {30. ādarśamukhajātakam}
+
+<377>
 
 [377,2]
 
@@ -10817,9 +10783,9 @@ r bhagnaḥ | tad āgaccha rājakulaṃ gacchāma iti tair api gulmakarakṣibhi
 saha tair aparai rājakulam ānīyata | tata āsthānīsamaye daṇḍikena saha sarve te
 pratīhāreṇādarśamukha...
 
-<383>
-
 {32. siṃhajātakam}
+
+<383>
 
 [383,2]
 
@@ -11452,11 +11418,9 @@ s tadavasthenāpi ca prajñāparicayaḥ kṛta iti vicintya
 
 siṃhajātakaṃ dvitīyam ||
 
-<404>
+{33. śakrajātakam}
 
 <405>
-
-{33. śakrajātakam}
 
 [405,2]
 
@@ -11829,9 +11793,9 @@ babhūva || tad evaṃ tena bhagavatā sarvasyāṃ jātau vartamānena kadācid
 
 śakrajātakaṃ tṛtīyam ||
 
-<417>
-
 {34. śyenakajātakam}
+
+<417>
 
 [417,2]
 
@@ -12313,11 +12277,9 @@ vārya tasya rājño jyeṣṭhatanayam abhiṣiktavantaḥ | sa ca rājā tīvr
 
 śyenakajātakaṃ caturtham ||
 
-<432>
+{35. sarvārthasiddhajātakam}
 
 <433>
-
-{35. sarvārthasiddhajātakam}
 
 [433,2]
 

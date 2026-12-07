@@ -119,7 +119,7 @@
   </teiHeader>
   <text>
     <body>
-      <div n="1 pratijñāsūtra PJS">
+      <div n="1 pratijñāsūtra &lt;PJS&gt;">
         <pb n="3"/><lg n="1.1" xml:id="v1_1">
           <l n="ab">viśuddhajñānadehāya trivedīdivyacakṣuṣe |</l>
           <l n="cd">śreyaḥprāptinimittāya namaḥ somārdhadhāriṇe ||</l>
@@ -633,7 +633,7 @@
           <l n="cd">tannirṇayārtham apy etat paraṃ śāstraṃ praṇīyate ||</l>
         </lg>
       </div>
-      <div n="2 codanāsūtra CDS">
+      <div n="2 codanāsūtra &lt;CDS&gt;">
         <lg n="2.1" xml:id="v2_1">
           <l n="ab">dharme sāmānyataḥ siddhe pramāṇaṃ codanocyate |</l>
           <l n="cd">svarūpādes tataḥ siddhaḥ, <pb n="35"/> svarūpaṃ ceha sūtryate ||</l>
@@ -1782,7 +1782,7 @@
           <l n="ab">kathyate bhāṣyakāreṇa phalaṃ hiṃsādivarjanam ||</l>
         </lg>
       </div>
-      <div n="3 nimittasūtra NMS">
+      <div n="3 nimittasūtra &lt;NMS&gt;">
         <lg n="3.1" xml:id="v3_1">
           <l n="ab">pratijñāvyatirekeṇa bhāṣyakāreṇa yady api |</l>
           <l n="cd">vakṣyamāṇā svapakṣasya yuktiḥ pūrvaṃ nidarśitā ||</l>
@@ -1792,7 +1792,7 @@
           <l n="cd">vṛttikāro 'dhikaṃ vāpi bhūtādi dvāram abravīt ||</l>
         </lg>
       </div>
-      <div n="4 pratyakṣasūtra PAS">
+      <div n="4 pratyakṣasūtra &lt;PAS&gt;">
         <pb n="97"/><lg n="4.1" xml:id="v4_1">
           <l n="ab">varṇyate sūtrabhedena yena pratyakṣalakṣaṇam |</l>
           <l n="cd">tena sūtrasya sambandho vācyaḥ pūrvapratijñayā ||</l>
@@ -2811,7 +2811,7 @@
         </lg>
         <label>5 autpattikasūtra</label>
       </div>
-      <div n="5,1 vṛttikāragrantha VKG">
+      <div n="5,1 vṛttikāragrantha &lt;VKG&gt;">
         <pb n="149"/><lg n="5,1.1" xml:id="v5_1_1">
           <l n="ab">pratyakṣādau niṣiddhe 'pi nanu lokaprasiddhitaḥ |</l>
           <l n="cd">dharmādharmau pramāsyete brāhmaṇādivivekavat ||</l>
@@ -2919,7 +2919,7 @@
           <l n="cd">tadrūpapratyayotpattes tadasadvādinām api ||</l>
         </lg>
       </div>
-      <div n="5,3 nirālambanavāda NAV">
+      <div n="5,3 nirālambanavāda &lt;NAV&gt;">
         <lg n="5,3.1" xml:id="v5_3_1">
           <l n="ab">pramāṇatvāpramāṇatve puṇyapāpādi tatphalam |</l>
           <l n="cd">vidhyarthavādamantrārthanāmadheyādikalpanā ||</l>
@@ -3726,7 +3726,7 @@
           <l n="cd">āsthānivṛttyarthamavādi bauddhair grāhaṃ gatās tatra kathañ cid anye ||</l>
         </lg>
       </div>
-      <div n="5,4 śunyavāda SNV">
+      <div n="5,4 śunyavāda &lt;SNV&gt;">
         <lg n="5,4.1" xml:id="v5_4_1">
           <l n="ab">evam ukte 'numānasya jñānam āśritya dūṣaṇe |</l>
           <l n="cd">jñānapravṛttyaśaktyā tu paraḥ pratyavatiṣṭhate ||</l>
@@ -4783,7 +4783,7 @@
           <l n="cd">ubhayatattvavidāṃ paramārthataḥ, kṣamam idaṃ dhuri dharmavicāraṇe ||</l>
         </lg>
       </div>
-      <div n="5,5 anumānapariccheda AMP">
+      <div n="5,5 anumānapariccheda &lt;AMP&gt;">
         <pb n="246"/><lg n="5,5.1" xml:id="v5_5_1">
           <l n="ab">pratyakṣāvyabhicāritvād evaṃlakṣaṇakaṃ ca yat |</l>
           <l n="cd">prasiddham anumānādi na parīkṣyaṃ tad apy ataḥ ||</l>
@@ -5537,7 +5537,7 @@
           <l n="cd">yadvastu lokaḥ pratipadyate 'smin dvidhāpi tacchaktyata eva vaktum ||</l>
         </lg>
       </div>
-      <div n="5,6 śabdapariccheda SBP">
+      <div n="5,6 śabdapariccheda &lt;SBP&gt;">
         <lg n="5,6.1" xml:id="v5_6_1">
           <l n="ab">pratyakṣādiṣu vaktavyaṃ śabdamātrasya lakṣaṇam |</l>
           <l n="cd">adatitvariteneha kiṃ śāstrād abhidhīyate ||<pb n="288"/></l>
@@ -5986,7 +5986,7 @@
           <l n="cd">dṛṣṭvānumānavyatirekabhītāḥ kliṣṭāḥ padābhedavicāraṇāyām ||</l>
         </lg>
       </div>
-      <div n="5,7 upamānapariccheda UMP">
+      <div n="5,7 upamānapariccheda &lt;UMP&gt;">
         <lg n="5,7.1" xml:id="v5_7_1">
           <l n="ab">kīdṛggavaya ityevaṃ pṛṣṭo nāgarikair yadi |</l>
           <l n="cd">bravītyāraṇyako vākyaṃ yathā gaur gavayas tathā ||<pb n="308"/></l>
@@ -6204,7 +6204,7 @@
           <l n="cd">matir api ca tathaiva drāgivotpadyate 'sminn itaraviṣayabodhe 'saty apītthaṃ ca bādhaḥ ||</l>
         </lg>
       </div>
-      <div n="5,8 arthāpattipariccheda AAP">
+      <div n="5,8 arthāpattipariccheda &lt;AAP&gt;">
         <pb n="320"/><lg n="5,8.1" xml:id="v5_8_1">
           <l n="ab">pramāṇaṣaṭkavijñāto yatrārtho nānyathā bhavet |</l>
           <l n="cd">adṛṣṭaṃ kalpayed anyaṃ sārthāpattir udāhṛtā ||</l>
@@ -6558,7 +6558,7 @@
           <l n="cd">evaṃsvabhāvāpy anumānaśabdaṃ labheta ced asti yathepsitaṃ naḥ ||</l>
         </lg>
       </div>
-      <div n="5,9 abhāvapariccheda ABH">
+      <div n="5,9 abhāvapariccheda &lt;ABH&gt;">
         <lg n="5,9.1" xml:id="v5_9_1">
           <l n="ab">pramāṇapañcakaṃ yatra vasturūpe na jāyate |<pb n="336"/></l>
           <l n="cd">vastusattāvabodhārthaṃ tatrābhāvapramāṇatā ||</l>
@@ -6792,7 +6792,7 @@
           <l n="cd">jagati bahu na tathyaṃ nityam aitihyam uktaṃ bhavati tu yadi satyaṃ nāgamād bhidyate tat ||</l>
         </lg>
       </div>
-      <div n="5,10 citrākṣepavāda CAV">
+      <div n="5,10 citrākṣepavāda &lt;CAV&gt;">
         <lg n="5,10.1" xml:id="v5_10_1">
           <l n="ab">paralokaphalāḥ pūrvam ākṣiptāś codanāḥ paraiḥ |</l>
           <l n="cd">idānīm aihikākṣepaḥ, <pb n="350"/> sūtrakāreṇa codyate ||</l>
@@ -6854,7 +6854,7 @@
           <l n="cd">vedavākyaikadeśatvāc citrādivacaneṣv api ||</l>
         </lg>
       </div>
-      <div n="5,11 sambandhākṣepavāda SAV">
+      <div n="5,11 sambandhākṣepavāda &lt;SAV&gt;">
         <pb n="353"/><lg n="5,11.1" xml:id="v5_11_1">
           <l n="ab">svapakṣasādhanaṃ tāvat na mṛṣā vaidikaṃ vacaḥ |</l>
           <l n="cd">svārthe vaktranapekṣatvāt padārthapadabuddhivat ||</l>
@@ -7043,7 +7043,7 @@
           <l n="cd">samaṃ nāsty anayoḥ kiñ cit tenāsaṅgatatā svataḥ ||</l>
         </lg>
       </div>
-      <div n="5,12 sphoṭavāda SPH">
+      <div n="5,12 sphoṭavāda &lt;SPH&gt;">
         <lg n="5,12.1" xml:id="v5_12_1">
           <l n="ab">ādhārātmani vijñāte sukham ādheyabodhanam |</l>
           <l n="cd">tasyaiva tāvat prastāvād atha gaur ity ato 'bravīt ||</l>
@@ -7602,7 +7602,7 @@
           <l n="cd">kāryāṇi vākyāvayavāśrayāṇi satyāni kartuṃ kṛta eṣa yatnaḥ ||</l>
         </lg>
       </div>
-      <div n="5,13 ākṛtivāda AKV">
+      <div n="5,13 ākṛtivāda &lt;AKV&gt;">
         <pb n="385"/><lg n="5,13.1" xml:id="v5_13_1">
           <l n="ab">ākṛtivyatirikte 'rthe sambandho nityatāsya ca |</l>
           <l n="cd">na sidhyetām iti jñātvā tad vācyatvam ihocyate ||</l>
@@ -7909,7 +7909,7 @@
           <l n="ef">granthe vindhyanivāsena bhrānteḥ sādṛśyam ucyate ||</l>
         </lg>
       </div>
-      <div n="5,14 apohavāda APV">
+      <div n="5,14 apohavāda &lt;APV&gt;">
         <pb n="400"/><lg n="5,14.1" xml:id="v5_14_1">
           <l n="ab">agonivṛttiḥ sāmānyaṃ vācyaṃ yaiḥ parikalpitam |</l>
           <l n="cd">gotvaṃ vastv eva tair uktam ago 'pohagirā sphuṭam ||</l>
@@ -8615,7 +8615,7 @@
           <l n="cd">nāvātiṣṭhata ity atra kathyate lokavartmanā ||</l>
         </lg>
       </div>
-      <div n="5,15 vanavāda VAV">
+      <div n="5,15 vanavāda &lt;VAV&gt;">
         <lg n="5,15.1" xml:id="v5_15_1">
           <l n="ab">sāsnādibhir viśiṣṭatvam ākṛter ucyate katham |</l>
           <l n="cd">yadāvayavisambandhi gotvaṃ nāvayave sthitam ||</l>
@@ -9006,7 +9006,7 @@
           <l n="cd">bhavati ca janadṛṣṭyā jātipaṅktyādibhedo yadi tu na ghaṭate 'sau naiva bādho 'sti kaś cit ||</l>
         </lg>
       </div>
-      <div n="5,16 sambandhākṣepaparihāra SAP">
+      <div n="5,16 sambandhākṣepaparihāra &lt;SAP&gt;">
         <pb n="453"/><lg n="5,16.1" xml:id="v5_16_1">
           <l n="ab">bhavetāṃ nāma śabdārthau yāvetāvuditau tvayā |</l>
           <l n="cd">yadarthas tu prayāso 'yaṃ sa sambandho nirūpyatām ||</l>
@@ -9573,7 +9573,7 @@
           <l n="ef">arthāpattyāvabuddhyante sambandhaṃ tripramāṇakam ||</l>
         </lg>
       </div>
-      <div n="5,17 citrākṣepaparihāra CAP">
+      <div n="5,17 citrākṣepaparihāra &lt;CAP&gt;">
         <pb n="483"/><lg n="5,17.1" xml:id="v5_17_1">
           <l n="ab">citrādiniṣphalatve 'pi yaduktaṃ sādhanadvayam |</l>
           <l n="cd">tatra hetor asiddhatvam ānantaryaṃ hy acoditam ||</l>
@@ -9679,7 +9679,7 @@
           <l n="cd">phalati yadi na sarvaṃ tat kadā cit tadaiva dhruvam aparam abhuktaṃ karma śāstrīyamās te ||</l>
         </lg>
       </div>
-      <div n="5,18 ātmavāda ATV">
+      <div n="5,18 ātmavāda &lt;ATV&gt;">
         <pb n="488"/><lg n="5,18.1" xml:id="v5_18_1">
           <l n="ab">sākṣād yady api sambandho nātmano yajñasādhanaiḥ |</l>
           <l n="cd">tathāpi lakṣaṇāvṛttyā śarīradvārako bhavet ||</l>
@@ -10276,7 +10276,7 @@
           <l n="cd">dṛḍhatvam etadviṣayaś ca bodhaḥ prayāti vedāntaniṣevaṇena ||</l>
         </lg>
       </div>
-      <div n="6 śabdanityatādhikaraṇa SNA">
+      <div n="6 śabdanityatādhikaraṇa &lt;SNA&gt;">
         <lg n="6.1" xml:id="v6_1">
           <l n="ab">yady anityatvapakṣe 'pi śabdād artho 'vagamyate |</l>
           <l n="cd">anādir vyavahāraś ca nityatvaṃ kiṃ nu sādhyate ||</l>
@@ -12063,7 +12063,7 @@
           <l n="cd">tasmād anirdhāritahetumārgaḥ sarvatra sākṣād bhavatīti nityaḥ ||</l>
         </lg>
       </div>
-      <div n="7 vākyādhikaraṇa VAA">
+      <div n="7 vākyādhikaraṇa &lt;VAA&gt;">
         <pb n="598"/><lg n="7.1" xml:id="v7_1">
           <l n="ab">padārthapadasambandhanityatve sādhite 'pi vaḥ |</l>
           <l n="cd">naiva vedapramāṇatvaṃ vākyārthaṃ prati sidhyati ||<pb n="599"/></l>
@@ -13544,7 +13544,7 @@
           <l n="cd">tathā hy adyatanasyāpi te kurvantīdṛśīṃ matim ||</l>
         </lg>
       </div>
-      <div n="8 vedapauruṣeyatādhikaraṇa VPA">
+      <div n="8 vedapauruṣeyatādhikaraṇa &lt;VPA&gt;">
         <lg n="8.1" xml:id="v8_1">
           <l n="ab">vacanāntarasādharmyāt kartuḥ sāmānyasamplave |</l>
           <l n="cd">samākhyayā viśeṣo 'yaṃ kaṭhādiravadhāryate ||<pb n="670"/></l>

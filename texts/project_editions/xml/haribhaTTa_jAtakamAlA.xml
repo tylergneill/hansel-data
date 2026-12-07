@@ -120,8 +120,8 @@
   </teiHeader>
   <text>
     <body>
-      <pb n="41"/><div n="0. prologue">
-        <lg type="group" n="41,2" xml:id="p41_l2">
+      <div n="0. &lt;prologue&gt;">
+        <pb n="41"/><lg type="group" n="41,2" xml:id="p41_l2">
           <lg>
             <l>yaḥ prāptavān akhilapāramitābalena<caesura/><lb n="3"/> śāntaṃ padaṃ kusumaketuviṣādakāri |<lb n="4"/></l>
             <l>tasmai viśuddhaguṇadīdhitimaṇḍalāya<caesura/><lb n="5"/> mohāndhakāraśikhine munaye namo 'stu || 0.1 ||<lb n="6"/></l>
@@ -155,10 +155,10 @@
             <l>etāṃ cirād asadṛśastutipāṃsukīrṇāṃ<caesura/><lb n="16"/> buddhāvadānasalilaiḥ snapayāmi vācam || 0.8 ||<lb n="17"/></l>
           </lg>
         </lg>
-        <p xml:id="p42_l17" n="42,17">dhārmakathiko hy ārṣasūtram anuvarṇya paścād bodhisattvajātakānuvarṇanayā citrabhavanam iva <lb n="18"/> pradīpaprabhayā sutarām uddyotayati śrotṛjanasya ca manasy adhikāṃ prītim utpādayatīti <lb n="19"/> bhagavatas traidhātukopapannānāṃ sattvānāṃ vyasanaparamparāpanodāya samutpāditamahā<lb n="20" break="no"/>praṇidheś caritam anuvarṇyamānam apāstastyānamiddhadoṣair avahitamanobhiḥ śrotṛbhir amṛta<lb n="21" break="no"/>m iva pipāsubhir anekasaṃsāraduḥkhakṣayāya samāsvādayitavyam iti || <pb n="43"/></p>
+        <p xml:id="p42_l17" n="42,17">dhārmakathiko hy ārṣasūtram anuvarṇya paścād bodhisattvajātakānuvarṇanayā citrabhavanam iva <lb n="18"/> pradīpaprabhayā sutarām uddyotayati śrotṛjanasya ca manasy adhikāṃ prītim utpādayatīti <lb n="19"/> bhagavatas traidhātukopapannānāṃ sattvānāṃ vyasanaparamparāpanodāya samutpāditamahā<lb n="20" break="no"/>praṇidheś caritam anuvarṇyamānam apāstastyānamiddhadoṣair avahitamanobhiḥ śrotṛbhir amṛta<lb n="21" break="no"/>m iva pipāsubhir anekasaṃsāraduḥkhakṣayāya samāsvādayitavyam iti || </p>
       </div>
       <div n="1. prabhāsajātakam">
-        <lg xml:id="p43_l2" n="43,2">
+        <pb n="43"/><lg xml:id="p43_l2" n="43,2">
           <l>vividhakleśabhujaṅgāj<caesura/><lb n="3"/> jagad uddhartuṃ bhavaughapātālāt |<lb n="4"/></l>
           <l>buddhatvāya viśālo<caesura/><lb n="5"/> na bhavaty amahātmanāṃ praṇidhiḥ || 1.1 ||<lb n="6"/></l>
         </lg>
@@ -384,10 +384,10 @@
           </lg>
         </lg>
         <p xml:id="p55_l9" n="55,9">tad evaṃ śrutasugataguṇamāhātmyāḥ puruṣaviśeṣāḥ śarīriṇāṃ saṃsāraduḥkhocchittaye <lb n="10"/> buddhatvādhigamāya vīryasaṃnāham ābaddhavanta iti vicintya samyaksaṃbodhilābhāya <lb n="11"/> ghaṭamānena dhīmatā prathamam eva dānapāramitāyāṃ yatnaḥ karaṇīya iti || <lb n="12"/></p>
-        <p xml:id="p55_l12" n="55,12">prabhāsajātakaṃ samāptam || <pb n="56"/><pb n="57"/></p>
+        <p xml:id="p55_l12" n="55,12">prabhāsajātakaṃ samāptam || </p>
       </div>
       <div n="2. badaradvīpajātakam">
-        <lg xml:id="p57_l2" n="57,2">
+        <pb n="57"/><lg xml:id="p57_l2" n="57,2">
           <l>yaḥ paraduḥkhair duḥkhī<caesura/><lb n="3"/> tadvicchittyai kṛtapratijñaś ca |<lb n="4"/></l>
           <l>jagadartham īhamānaḥ<caesura/><lb n="5"/> sa eva sahate svaduḥkhāni || 2.1 ||<lb n="6"/></l>
         </lg>
@@ -561,10 +561,10 @@
           </lg>
         </lg>
         <p xml:id="p66_l15" n="66,15">tad evam ātmaduḥkham agaṇayitvā jagatsukhavidhāyino mahākāruṇikā na pratijñām ava<lb n="16" break="no"/>sādayanti mahātmāna iti svasukhanirapekṣeṇa parārthaniṣpādanapaṭunā bodhigāminā <lb n="17"/> bhavitavyam iti || <lb n="18"/></p>
-        <p xml:id="p66_l18" n="66,18">badaradvīpajātakaṃ dvitīyam || <pb n="67"/></p>
+        <p xml:id="p66_l18" n="66,18">badaradvīpajātakaṃ dvitīyam || </p>
       </div>
       <div n="3. dharmakāmajātakam">
-        <lg xml:id="p67_l2" n="67,2">
+        <pb n="67"/><lg xml:id="p67_l2" n="67,2">
           <l>nānyatra bodhisattvād<caesura/><lb n="3"/> ajñānatamonirastaye yogyaḥ |<lb n="4"/></l>
           <l>kaścit subhāṣitamaṇiṃ<caesura/><lb n="5"/> cikrāya prāṇamūlyena || 3.1 ||<lb n="6"/></l>
         </lg>
@@ -822,10 +822,10 @@
           </lg>
         </lg>
         <p xml:id="p79_l5" n="79,5">iti dharmadeśanāṃ kṛtvā bodhisattvaḥ sasuhṛjjano gṛhaṃ praviveśa || tad evaṃ subhāṣita<lb n="6" break="no"/>ratnaparīkṣāpaṭunā tena bhagavatā prāṇair api subhāṣitāni krītānīti vicintya <lb n="7"/> satatam eva duḥkhocchedam icchatā prājñena dharmakathāśravaṇe mahān ādaraḥ karaṇīyaḥ | <lb n="8"/> kalyāṇamitrasevā cābhilaṣitaphalaniṣpādinī bhavatīti tadanuvartinā bhavitavya<lb n="9" break="no"/>m iti || <lb n="10"/></p>
-        <p xml:id="p79_l10" n="79,10">dharmakāmajātakaṃ tṛtīyam || <pb n="80"/><pb n="81"/></p>
+        <p xml:id="p79_l10" n="79,10">dharmakāmajātakaṃ tṛtīyam || </p>
       </div>
       <div n="4. śaśajātakam">
-        <lg xml:id="p81_l2" n="81,2">
+        <pb n="81"/><lg xml:id="p81_l2" n="81,2">
           <l>tiryagyonigatair api<caesura/><lb n="3"/> sadbhiḥ prāṇāḥ parārtham utsṛṣṭāḥ |<lb n="4"/></l>
           <l>ko nāma puruṣabhūtaḥ<caesura/><lb n="5"/> saktiṃ dhanamātrake kuryāt || 4.1 ||<lb n="6"/></l>
         </lg>
@@ -1036,10 +1036,10 @@
           </lg>
         </lg>
         <p xml:id="p91_l15" n="91,15">tad evaṃ tiryaggato 'py asau bhagavān bodhisattvacaryāṃ caran prāṇair api paropakāraṃ kṛtavā<lb n="16" break="no"/>n iti buddhe bhagavati prasādaparāyaṇair bhavitavyam iti || <lb n="17"/></p>
-        <p xml:id="p91_l17" n="91,17">śaśajātakaṃ caturtham || <pb n="92"/><pb n="93"/></p>
+        <p xml:id="p91_l17" n="91,17">śaśajātakaṃ caturtham || </p>
       </div>
       <div n="5. candraprabhajātakam">
-        <lg xml:id="p93_l2" n="93,2">
+        <pb n="93"/><lg xml:id="p93_l2" n="93,2">
           <l>ko vismayaṃ na nītaḥ<caesura/><lb n="3"/> svaśirastyāgena bodhisattvasya |<lb n="4"/></l>
           <l>atha vā phalānurūpāḥ<caesura/><lb n="5"/> prāyo mahatāṃ samārambhāḥ || 5.1 ||<lb n="6"/></l>
         </lg>
@@ -1223,10 +1223,10 @@
           <l>seyaṃ pātitavāsavadhvajanibhā rājñaḥ śamālambinī<caesura/><lb n="15"/> lolābhiḥ parimṛśyate hutavahajvālāṅgulībhis tanuḥ || 5.38 ||<lb n="16"/></l>
         </lg>
         <p xml:id="p102_l16" n="102,16">tad evaṃ svaśiraḥparityāgo 'py askhalitamanasā bodhisattvabhūtena bhagavatā kṛta iti <lb n="17"/> vicintya bodhim icchatānyenāpi tyāgaparāyaṇena sādhunā bhavitavyam iti || <lb n="18"/></p>
-        <p xml:id="p102_l18" n="102,18">candraprabhajātakaṃ pañcamam || <pb n="103"/></p>
+        <p xml:id="p102_l18" n="102,18">candraprabhajātakaṃ pañcamam || </p>
       </div>
       <div n="6. rūpyāvatījātakam">
-        <lg xml:id="p103_l2" n="103,2">
+        <pb n="103"/><lg xml:id="p103_l2" n="103,2">
           <l>strītve 'pi bodhisattvaś<caesura/><lb n="3"/> chittvā māṃsaṃ dadau nijād dehāt |<lb n="4"/></l>
           <l>kim utādhikasattvabale<caesura/><lb n="5"/> parārthakuśale manuṣyatve || 6.1 ||<lb n="6"/></l>
         </lg>
@@ -1451,10 +1451,10 @@
           </lg>
         </lg>
         <p xml:id="p113_l17" n="113,17">tad evaṃ strītve 'pi tena bhagavatā svamāṃsāni dattāni ko nāma manuṣyabhūto bāhye <lb n="18"/> vastuny apekṣāṃ kuryād iti tyāgijanaprotsāhanāya varṇanīyam iti || <lb n="19"/></p>
-        <p xml:id="p113_l19" n="113,19">rūpyāvatījātakaṃ ṣaṣṭham || <pb n="114"/><pb n="115"/></p>
+        <p xml:id="p113_l19" n="113,19">rūpyāvatījātakaṃ ṣaṣṭham || </p>
       </div>
       <div n="7. śreṣṭhijātakam">
-        <lg xml:id="p115_l2" n="115,2">
+        <pb n="115"/><lg xml:id="p115_l2" n="115,2">
           <l>bahiraṅgam api dravyaṃ<caesura/><lb n="3"/> kṛcchrād guṇine 'pi dīyate nīcaiḥ |<lb n="4"/></l>
           <l>priyam api dehaṃ santas<caesura/><lb n="5"/> tiryagbhyo 'pi prayacchanti || 7.1 ||<lb n="6"/></l>
         </lg>
@@ -1655,10 +1655,10 @@
           <l>amucad amarasaṃghas tatra nirvāṇavahnau<caesura/><lb n="10"/> surabhikusumavarṣaṃ bodhisattvāsthirāśau || 7.43 ||<lb n="11"/></l>
         </lg>
         <p xml:id="p125_l11" n="125,11">tad evaṃ tena bhagavatā bodhisattvacaryāṃ caratā parārtha ātmā bahuśaḥ parityakta iti <lb n="12"/> vicintya buddhe bhagavati paraḥ prasādaḥ karaṇīya iti || <lb n="13"/></p>
-        <p xml:id="p125_l13" n="125,13">śreṣṭhijātakaṃ saptamam || <pb n="126"/><pb n="127"/></p>
+        <p xml:id="p125_l13" n="125,13">śreṣṭhijātakaṃ saptamam || </p>
       </div>
       <div n="8. padmakajātakam">
-        <lg xml:id="p127_l2" n="127,2">
+        <pb n="127"/><lg xml:id="p127_l2" n="127,2">
           <l>tatyāja bodhisattvas<caesura/><lb n="3"/> tṛṇam iva dehaṃ parārthasaṃsiddhyai |<lb n="4"/></l>
           <l>svasukhaṃ nāpekṣante<caesura/><lb n="5"/> parasukhasaṃpādino dhīrāḥ || 8.1 ||<lb n="6"/></l>
         </lg>
@@ -1841,10 +1841,10 @@
           </lg>
         </lg>
         <p xml:id="p137_l5" n="137,5">atha te 'mātyāḥ śokavaśād āgatabāṣpasalilabindunā karuṇavilāpena tena jyeṣṭha<lb n="6" break="no"/>putreṇa nivāpasalilāñjaliṃ dāpayitvā tad antaḥpuraṃ kathaṃcid āśvāsya taṃ vyādhigrastaṃ <lb n="7"/> janam ūcuḥ | kriyatāṃ tasya rājño 'bhiprāyaḥ | evaṃ hi sa pūjito bhaviṣyatīti | <lb n="8"/> atha sa janakāyaḥ śastraiś chittvā tasya rohītamatsyasya māṃsam ānīya vaidyābhi<lb n="9" break="no"/>hitena krameṇopayujya tasmād vyādheḥ pramumuce || tad evaṃ sa bhagavān bodhisattvabhūtaḥ <lb n="10"/> sattvārthaṃ duṣkarāṇi kṛtavān iti ko nāma tasmin mahākāruṇike bhagavati buddhe <lb n="11"/> sacetā jano bhaktimān na syād iti || <lb n="12"/></p>
-        <p xml:id="p137_l12" n="137,12">padmakajātakam aṣṭamam || <pb n="138"/><pb n="139"/></p>
+        <p xml:id="p137_l12" n="137,12">padmakajātakam aṣṭamam || </p>
       </div>
       <div n="9. brahmadattajātakam">
-        <lg xml:id="p139_l2" n="139,2">
+        <pb n="139"/><lg xml:id="p139_l2" n="139,2">
           <l>paripīḍyāpyātmānaṃ<caesura/><lb n="3"/> dānaphalajño dadāti dānāni |<lb n="4"/></l>
           <l>śrāmyati sa kṣetrabhuvi<caesura/><lb n="5"/> śraddhatte yaḥ phalaṃ bījāt || 9.1 ||<lb n="6"/></l>
         </lg>
@@ -1970,10 +1970,10 @@
             <l>dattvā cārthisukhātireki bahuśaḥ prāpnoti yo vā sukhaṃ<caesura/><lb n="21"/> taṃ dūrīkṛtaśeṣadātṛcaritaṃ dātāram āhur budhāḥ || 9.26 ||<pb n="145"/></l>
           </lg>
         </lg>
-        <p xml:id="p145_l1" n="145,1">sarvathā sanātheyaṃ pṛthivī yasyā bhavān goptā | tad upyantāṃ kṣetrabhūmiṣu sarvabījāni | <lb n="2"/> aham adyaivārabhya varṣiṣyā... <pb n="146"/><pb n="147"/></p>
+        <p xml:id="p145_l1" n="145,1">sarvathā sanātheyaṃ pṛthivī yasyā bhavān goptā | tad upyantāṃ kṣetrabhūmiṣu sarvabījāni | <lb n="2"/> aham adyaivārabhya varṣiṣyā... </p>
       </div>
       <div n="11. mṛgajātakam">
-        <lg xml:id="p147_l2" n="147,2">
+        <pb n="147"/><lg xml:id="p147_l2" n="147,2">
           <l>tṛṇam iva jīvitam iṣṭaṃ<caesura/><lb n="3"/> karuṇānugatāḥ parārtham ujjhantaḥ |<lb n="4"/></l>
           <l>kaṭhinamanasām api mano<caesura/><lb n="5"/> nayanti mṛdutāṃ mahātmānaḥ || 11.1 ||<lb n="6"/></l>
         </lg>
@@ -2197,10 +2197,10 @@
           </lg>
         </lg>
         <p xml:id="p158_l9" n="158,9">bodhisattvo 'pi ca tan mṛgayūthadvayam āśvāsya parāṃ prītim upajagāma || tad evaṃ para<lb n="10" break="no"/>hitaparāyaṇaḥ sa bhagavāṃs tiryagbhūto 'py āsīd iti vicintya tadupāropitaprasādā <lb n="11"/> bhavata yūyam iti || <lb n="12"/></p>
-        <p xml:id="p158_l12" n="158,12">mṛgajātakaṃ prathamam || <pb n="159"/></p>
+        <p xml:id="p158_l12" n="158,12">mṛgajātakaṃ prathamam || </p>
       </div>
       <div n="12. mayūrajātakam">
-        <lg xml:id="p159_l2" n="159,2">
+        <pb n="159"/><lg xml:id="p159_l2" n="159,2">
           <l>śīlaṃ paripālayatā<caesura/><lb n="3"/> trātāḥ sattvā mayūrabhūtena |<lb n="4"/></l>
           <l>prāṇabhayād yena purā<caesura/><lb n="5"/> kas tatra na ropayed bhaktim || 12.1 ||<lb n="6"/></l>
         </lg>
@@ -2594,10 +2594,10 @@
           </lg>
         </lg>
         <p xml:id="p180_l17" n="180,17">bodhisattvo 'pi ca sametya tan mayūrayūthaṃ ciravirahaparyutsukaṃ pakṣābhyām āliṅgya <lb n="18"/> samāśvāsayāmāsa || tad evam ātmani niṣkrayeṇa tena bhagavatā bodhisattvabhūtena <lb n="19"/> sattvāḥ prāṇātyayāt paripālitā iti vicintya sugatibhavanadvāraprakāśini pradī<lb n="20" break="no"/>pabhūte śīle bhavadbhir ādaraḥ karaṇīya iti || <lb n="21"/></p>
-        <p xml:id="p180_l21" n="180,21">mayūrajātakaṃ dvitīyam || <pb n="181"/></p>
+        <p xml:id="p180_l21" n="180,21">mayūrajātakaṃ dvitīyam || </p>
       </div>
       <div n="14. śyāmajātakam">
-        <p xml:id="p181_l2" n="181,2">... <lb n="3"/></p>
+        <pb n="181"/><p xml:id="p181_l2" n="181,2">... <lb n="3"/></p>
         <p xml:id="p181_l3" n="181,3">(tadyathānuśrūya)te | sakalapṛthivīsaṃpadīvaikasthāyāṃ vārāṇasyāṃ nayapratāpaprathita<lb n="4" break="no"/>parākramaḥ samyagavalokitaprajāhitāhito brahmadatto nāma rājā babhūva | tasya ca <lb n="5"/> śrutismṛtitattvāvabodhī svadharmānuṣṭhānaprakāśayaśāḥ sarvaśāstrapāragaḥ suraguru<lb n="6" break="no"/>r ivāmarapateḥ <lb n="7"/></p>
         <lg type="group" n="181,7" xml:id="p181_l7">
           <lg>
@@ -2803,10 +2803,10 @@
           <l>śarīrakaṃ tasya na yāvad ujjhitaṃ<caesura/><lb n="9"/> vayaḥsṛgālaiḥ kriyate vijarjaram |<lb n="10"/></l>
           <l>nareśvarāvāṃ kṛpaṇau tadantikaṃ<caesura/><lb n="11"/> tvam āśu tāvan naya duḥkhabhāginau || 14.44 ||<lb n="12"/></l>
         </lg>
-        <p xml:id="p191_l12" n="191,12">atha sa rājā tāv upagṛhya bāṇābhighāta... <pb n="192"/><pb n="193"/></p>
+        <p xml:id="p191_l12" n="191,12">atha sa rājā tāv upagṛhya bāṇābhighāta... </p>
       </div>
       <div n="16. kāśisundarajātakam">
-        <p xml:id="p193_l2" n="193,2">...(lo)kaviśvāsajananīṃ jananīm iva ca pravrajyāṃ vicintya parityajya sukhopa<lb n="3" break="no"/>natam api yauvarājyam upaśāntendriyagrāmaḥ suhṛdam iva saṃtoṣam avalambya tāpasa<lb n="4" break="no"/>pravrajyām āśritya <lb n="5"/></p>
+        <pb n="193"/><p xml:id="p193_l2" n="193,2">...(lo)kaviśvāsajananīṃ jananīm iva ca pravrajyāṃ vicintya parityajya sukhopa<lb n="3" break="no"/>natam api yauvarājyam upaśāntendriyagrāmaḥ suhṛdam iva saṃtoṣam avalambya tāpasa<lb n="4" break="no"/>pravrajyām āśritya <lb n="5"/></p>
         <lg type="group" n="193,5" xml:id="p193_l5">
           <lg>
             <l>kṛtvoṭajaṃ girivane girisāracetāḥ<caesura/><lb n="6"/> kīrṇājiraṃ mṛgamayūracakorayūthaiḥ |<lb n="7"/></l>
@@ -2886,10 +2886,10 @@
             <l>ciram akhilakalāvicakṣaṇābhiḥ<caesura/><lb n="4"/> saha paribhogasukhaṃ yad aṅganābhiḥ || 16.18 ||<lb n="5"/></l>
           </lg>
         </lg>
-        <p xml:id="p198_l5" n="198,5">atha bodhisattvas tasyās tam ātmābhiprāyaṃ vijñā(ya) ... <pb n="199"/></p>
+        <p xml:id="p198_l5" n="198,5">atha bodhisattvas tasyās tam ātmābhiprāyaṃ vijñā(ya) ... </p>
       </div>
       <div n="18. priyapiṇḍajātakam">
-        <p xml:id="p199_l2" n="199,2">... kariṣyati | aham api ca devapādasakāśam āgamiṣyāmīti | atha duṣṭāmātya<lb n="3" break="no"/>protsāhito meruḥ priyapiṇḍāya dūtaṃ prāhiṇot | sa ca dūtaḥ priyapiṇḍam upagamya <lb n="4"/> merusaṃdeśam ittham abhidadhau | <lb n="5"/></p>
+        <pb n="199"/><p xml:id="p199_l2" n="199,2">... kariṣyati | aham api ca devapādasakāśam āgamiṣyāmīti | atha duṣṭāmātya<lb n="3" break="no"/>protsāhito meruḥ priyapiṇḍāya dūtaṃ prāhiṇot | sa ca dūtaḥ priyapiṇḍam upagamya <lb n="4"/> merusaṃdeśam ittham abhidadhau | <lb n="5"/></p>
         <lg xml:id="p199_l5" n="199,5">
           <l>āgamya pitrā tava majjano 'yaṃ<caesura/><lb n="6"/> vittāpahāreṇa kṛto viṣādī |<lb n="7"/></l>
           <l>bhavān apītthaṃ sahatām idānīm<caesura/><lb n="8"/> asmadbalānāṃ mahatāṃ nipātam || 18.68 ||<lb n="9"/></l>
@@ -2965,10 +2965,10 @@
           <l>prāleyaśailam anilāhatabhūrjavṛkṣam<caesura/><lb n="16"/> ullaṅghya kundadhavalaṃ svapuraṃ jagāma || 18.83 ||<lb n="17"/></l>
         </lg>
         <p xml:id="p203_l17" n="203,17">tad evaṃ tena bhagavatā bodhisattvabhūtena kṛtāpakāreṣv api kṣamā na śithilīkṛteti <lb n="18"/> vicintya yuṣmābhiḥ kṣāntibhāvanayātmaśuddhiḥ karaṇīyeti || <lb n="19"/></p>
-        <p xml:id="p203_l19" n="203,19">priyapiṇḍajātakam aṣṭamam || <pb n="204"/><pb n="205"/></p>
+        <p xml:id="p203_l19" n="203,19">priyapiṇḍajātakam aṣṭamam || </p>
       </div>
       <div n="19. hastijātakam">
-        <lg xml:id="p205_l2" n="205,2">
+        <pb n="205"/><lg xml:id="p205_l2" n="205,2">
           <l>jānāti kṣāntiphalaṃ<caesura/><lb n="3"/> ya eva rāgādiśāntim anvicchan |<lb n="4"/></l>
           <l>kurute sa eva dhīraḥ<caesura/><lb n="5"/> praharaty api vairiṇi kṣāntim || 19.1 ||<lb n="6"/></l>
         </lg>
@@ -3170,10 +3170,10 @@
           <l>kṣitipatir api vismayaṃ jagāma<caesura/><lb n="16"/> dviradapateḥ karuṇāṃ muhur vicintya || 19.43 ||<lb n="17"/></l>
         </lg>
         <p xml:id="p215_l17" n="215,17">tad evaṃ kṣāntiphalam abhilaṣantaḥ karuṇātmakāḥ śastreṇāpi praharati vairiṇi satyā<lb n="18" break="no"/>m api śaktau kṣamanta eva mahātmāna ity avadhārya kṣamāyām ādaraḥ karaṇīya iti || <lb n="19"/></p>
-        <p xml:id="p215_l19" n="215,19">hastijātakaṃ navamam || <pb n="216"/><pb n="217"/></p>
+        <p xml:id="p215_l19" n="215,19">hastijātakaṃ navamam || </p>
       </div>
       <div n="20. candrajātakam">
-        <lg xml:id="p217_l2" n="217,2">
+        <pb n="217"/><lg xml:id="p217_l2" n="217,2">
           <l>apahṛtadaṃṣṭra ivāhiḥ<caesura/><lb n="3"/> kṣāmyati śaktyā vinā saroṣo 'pi |<lb n="4"/></l>
           <l>sati sāmarthye nojjhati<caesura/><lb n="5"/> yaḥ kṣāntiṃ sa kṣamī jñeyaḥ || 20.1 ||<lb n="6"/></l>
         </lg>
@@ -3482,10 +3482,10 @@
           </lg>
         </lg>
         <p xml:id="p231_l11" n="231,11">tad evaṃ tena bhagavatā bodhisattvabhūtenāpakāriṇy api kṣamā na śithilīkṛteti vi<lb n="12" break="no"/>cintya śreyogaveṣibhiḥ kṣāntibalair bhavitavyam iti || <lb n="13"/></p>
-        <p xml:id="p231_l13" n="231,13">candrajātakaṃ daśamam || <pb n="232"/><pb n="233"/></p>
+        <p xml:id="p231_l13" n="231,13">candrajātakaṃ daśamam || </p>
       </div>
       <div n="22. mṛgajātakam">
-        <lg xml:id="p233_l2" n="233,2">
+        <pb n="233"/><lg xml:id="p233_l2" n="233,2">
           <l>na vinā vīryāt tanv api<caesura/><lb n="3"/> phalam īpsitam āpyate jagadbhūtyai |<lb n="4"/></l>
           <l>iti khedam agaṇayitvā<caesura/><lb n="5"/> vyāyacchante mahābhāgāḥ || 22.1 ||<lb n="6"/></l>
         </lg>
@@ -3846,10 +3846,10 @@
             <l>iti parivigaṇayya prāptum atyantaniṣṭhāṃ<caesura/><lb n="10"/> bhuvanahitavidhāne mā sma gātālasat vam || 22.76 ||<lb n="11"/></l>
           </lg>
         </lg>
-        <p xml:id="p248_l11" n="248,11">mṛgajātakaṃ dvitīyam || <pb n="249"/></p>
+        <p xml:id="p248_l11" n="248,11">mṛgajātakaṃ dvitīyam || </p>
       </div>
       <div n="23. kanakavarmajātakam">
-        <lg xml:id="p249_l2" n="249,2">
+        <pb n="249"/><lg xml:id="p249_l2" n="249,2">
           <l>yena praṇidhir upāttaḥ<caesura/><lb n="3"/> sakalajagadduḥkhaśāntaye sudhiyā |<lb n="4"/></l>
           <l>sa jñātijanaṃ vyasanāt<caesura/><lb n="5"/> trāyata iti ko 'tra saṃdehaḥ || 23.1 ||<lb n="6"/></l>
         </lg>
@@ -4265,10 +4265,10 @@
           </lg>
         </lg>
         <p xml:id="p271_l5" n="271,5">sarvathā dhanyās te ye tadā saṃsāraduḥkhavicchedinīṃ siṃhāsanāvasthitasya niḥśreyasa<lb n="6" break="no"/>kāmāḥ prāptābhisaṃbodhes tava dharmyāṃ kathāṃ śroṣyantīti || tad evam atyantam eva <lb n="7"/> sakalalokahitapravṛtto 'sau pārthagjanye 'py āsīd bhagavān iti vicintya buddhe bhaga<lb n="8" break="no"/>vati muktim icchatā śrāddhena kalyāṇāśayena ca kulaputreṇa prasādapareṇa bhavitavya<lb n="9" break="no"/>m iti || <lb n="10"/></p>
-        <p xml:id="p271_l10" n="271,10">kanakavarmajātakaṃ tṛtīyam || <pb n="272"/><pb n="273"/></p>
+        <p xml:id="p271_l10" n="271,10">kanakavarmajātakaṃ tṛtīyam || </p>
       </div>
       <div n="24. mūlikajātakam">
-        <lg xml:id="p273_l2" n="273,2">
+        <pb n="273"/><lg xml:id="p273_l2" n="273,2">
           <l>ripum api nopekṣante<caesura/><lb n="3"/> karuṇāmṛducetaso gadagrastam |<lb n="4"/></l>
           <l>lokasya bandhubhūtāḥ<caesura/><lb n="5"/> kiṃ punar ucchinnajanmānam || 24.1 ||<lb n="6"/></l>
         </lg>
@@ -4416,10 +4416,10 @@
           <l>āttauṣadhir malayaśailavanāntarālāl<caesura/><lb n="16"/> lokasya rogam apanetum agāj janāntam || 24.32 ||<lb n="17"/></l>
         </lg>
         <p xml:id="p279_l17" n="279,17">tad evaṃ sa bhagavān bodhisattvabhūtaḥ sakalalokasya kleśavyādhim apahartukāmaḥ karu<lb n="18" break="no"/>ṇāprotsāhitavīryabalaḥ svakhedam agaṇayitvā glānaṃ pratyekabuddhaṃ paricacārety ataḥ <lb n="19"/> kuśalaphalam abhilaṣatā kulaputreṇa glānaparicaryāyāṃ nānādareṇa bhavitavyam iti || <lb n="20"/></p>
-        <p xml:id="p279_l20" n="279,20">mūlikajātakaṃ caturtham || <pb n="280"/><pb n="281"/></p>
+        <p xml:id="p279_l20" n="279,20">mūlikajātakaṃ caturtham || </p>
       </div>
       <div n="25. kinnarīsudhanajātakam">
-        <lg xml:id="p281_l2" n="281,2">
+        <pb n="281"/><lg xml:id="p281_l2" n="281,2">
           <l>māṃ prati sukhī sa loke<caesura/><lb n="3"/> yasya kvacid apy apahnavo nāsti |<lb n="4"/></l>
           <l>sa ca jātaḥ śatrusamo<caesura/><lb n="5"/> jātaṃ ca mahābhayaṃ duḥkham || 25.1 ||<lb n="6"/></l>
         </lg>
@@ -5441,10 +5441,10 @@
             <l>dūrād imān parihṛtān muhur ātmakāmair<caesura/><lb n="6"/> āśīviṣān iva cirāya jahīta kāmān || 25.242 ||<lb n="7"/></l>
           </lg>
         </lg>
-        <p xml:id="p331_l7" n="331,7">kinnarīsudhanajātakaṃ pañcamam || <pb n="332"/><pb n="333"/></p>
+        <p xml:id="p331_l7" n="331,7">kinnarīsudhanajātakaṃ pañcamam || </p>
       </div>
       <div n="26. jājvalijātakam">
-        <lg xml:id="p333_l2" n="333,2">
+        <pb n="333"/><lg xml:id="p333_l2" n="333,2">
           <l>dhyānapradīpabhāsā<caesura/><lb n="3"/> labdhāloko 'pi naiti nirvāṇam |<lb n="4"/></l>
           <l>yad bodhiṃ prāptumanās<caesura/><lb n="5"/> tat sattvahitānubandhāya || 26.1 ||<lb n="6"/></l>
         </lg>
@@ -5573,10 +5573,10 @@
           <l>nāsāgrasthitanayanas taror adhastād<caesura/><lb n="5"/> ārebhe punar api yogam ekacittaḥ || 26.28 ||<lb n="6"/></l>
         </lg>
         <p xml:id="p339_l6" n="339,6">tad evaṃ dhyānavilokitatattvaḥ kṣamo 'pi nirvāṇam upagantuṃ sa bhagavān bodhisattvabhūto <lb n="7"/> lokahitāya bahūpadrave 'pi saṃsāre paribhrāntavān iti vicintya buddhe bhagavati paraḥ <lb n="8"/> prasāda utpādanīya iti || <lb n="9"/></p>
-        <p xml:id="p339_l9" n="339,9">jājvalijātakaṃ ṣaṣṭham || <pb n="340"/><pb n="341"/></p>
+        <p xml:id="p339_l9" n="339,9">jājvalijātakaṃ ṣaṣṭham || </p>
       </div>
       <div n="27. keśavajātakam">
-        <lg xml:id="p341_l2" n="341,2">
+        <pb n="341"/><lg xml:id="p341_l2" n="341,2">
           <l>prajñā vā vīryaṃ vā<caesura/><lb n="3"/> puṇyāni mahānti vā viśuddhāni |<lb n="4"/></l>
           <l>sarvam idam unnatadhiyāṃ<caesura/><lb n="5"/> mahatāṃ lokopakārāya || 27.1 ||<lb n="6"/></l>
         </lg>
@@ -6010,10 +6010,10 @@
         <lg xml:id="p363_l9" n="363,9">
           <l>atiricya tava prajñā varta...<caesura/><lb n="10"/> ... || 27.92 ||<lb n="11"/></l>
         </lg>
-        <p xml:id="p363_l11" n="363,11">... <pb n="364"/><pb n="365"/></p>
+        <p xml:id="p363_l11" n="363,11">... </p>
       </div>
       <div n="28. padakajātakam">
-        <p xml:id="p365_l2" n="365,2">... <lb n="3"/></p>
+        <pb n="365"/><p xml:id="p365_l2" n="365,2">... <lb n="3"/></p>
         <lg type="group" n="365,3" xml:id="p365_l3">
           <lg>
             <l>... salajjaṃ<caesura/><lb n="4"/> tāta tvam eva śaraṇaṃ mama duḥkhitāyāḥ |<lb n="5"/></l>
@@ -6068,10 +6068,10 @@
           </lg>
         </lg>
         <p xml:id="p367_l5" n="367,5">atha sa rājā sādhu sādhv iti bodhisattvam abhisaṃrādhya mahatyā saparyayā satkṛtya <lb n="6"/> svabhavanaṃ visasarja | padako 'pi pitrānujñātas tāṃ kinnarīṃ bhartṛputraviyogaduḥkhitāṃ <lb n="7"/> prasādyānīyaikatra sukham avāpa || tad evaṃ tena bhagavatā pārthagjanye 'pi sati prajñayā <lb n="8"/> loko vismayaṃ nītaḥ kim utābhisaṃbuddheneti vicintya ko nāma sacetano buddhe <lb n="9"/> bhagavati na prasādam utpādayed iti || <lb n="10"/></p>
-        <p xml:id="p367_l10" n="367,10">padakajātakam aṣṭamam || <pb n="368"/><pb n="369"/></p>
+        <p xml:id="p367_l10" n="367,10">padakajātakam aṣṭamam || </p>
       </div>
       <div n="29. nirupamājātakam">
-        <lg xml:id="p369_l2" n="369,2">
+        <pb n="369"/><lg xml:id="p369_l2" n="369,2">
           <l>enaḥpātālatale<caesura/><lb n="3"/> viṣayāribhir asyamānam atibhīmam |<lb n="4"/></l>
           <l>niruṇaddhi janaṃ dūrān<caesura/><lb n="5"/> mitram iva subhāṣitaṃ prasabham || 29.1 ||<lb n="6"/></l>
         </lg>
@@ -6218,10 +6218,10 @@
         <lg xml:id="p376_l17" n="376,17">
           <l>sahāmātyena pāpena mā ...<caesura/><lb n="18"/> ... || 29.29 ||<lb n="19"/></l>
         </lg>
-        <p xml:id="p376_l19" n="376,19">... <pb n="377"/></p>
+        <p xml:id="p376_l19" n="376,19">... </p>
       </div>
       <div n="30. ādarśamukhajātakam">
-        <p xml:id="p377_l2" n="377,2">... (a)tha daṇḍiko 'śvanivāraṇāya pāśāṇaṃ cikṣepa | <lb n="3"/></p>
+        <pb n="377"/><p xml:id="p377_l2" n="377,2">... (a)tha daṇḍiko 'śvanivāraṇāya pāśāṇaṃ cikṣepa | <lb n="3"/></p>
         <lg type="group" n="377,3" xml:id="p377_l3">
           <lg>
             <l>udbhūtāśvakhuradhvānam adhvānaṃ projjhya gacchataḥ |<lb n="4"/></l>
@@ -6325,10 +6325,10 @@
             <l>bandhūn utthāpayāmāsa nigadann iti vihvalaḥ || 30.32 ||<lb n="18"/></l>
           </lg>
         </lg>
-        <p xml:id="p381_l18" n="381,18">asmān nyagrodhāt patitena piśācena mama bāhur ayaṃ bhagnaḥ | tat prajvālayantu bhavanto <lb n="19"/> dīpikām iti | atha tatra kecit prakṛtibhīravaḥ piśāca iti śrutvā diśaḥ pra<lb n="20" break="no"/>ṇeśuḥ | apare tu dīpikāṃ jvālayitvā dadṛśus taṃ brāhmaṇaṃ patanābhighātavedanayā <pb n="382"/> paryākulam abhiniṣṭanantam | ālokya ca durātmanā tvayā gulmakādhipater bāhu<lb n="2" break="no"/>r bhagnaḥ | tad āgaccha rājakulaṃ gacchāma iti tair api gulmakarakṣibhiḥ prabhātasamaye <lb n="3"/> saha tair aparai rājakulam ānīyata | tata āsthānīsamaye daṇḍikena saha sarve te <lb n="4"/> pratīhāreṇādarśamukha... <pb n="383"/></p>
+        <p xml:id="p381_l18" n="381,18">asmān nyagrodhāt patitena piśācena mama bāhur ayaṃ bhagnaḥ | tat prajvālayantu bhavanto <lb n="19"/> dīpikām iti | atha tatra kecit prakṛtibhīravaḥ piśāca iti śrutvā diśaḥ pra<lb n="20" break="no"/>ṇeśuḥ | apare tu dīpikāṃ jvālayitvā dadṛśus taṃ brāhmaṇaṃ patanābhighātavedanayā <pb n="382"/> paryākulam abhiniṣṭanantam | ālokya ca durātmanā tvayā gulmakādhipater bāhu<lb n="2" break="no"/>r bhagnaḥ | tad āgaccha rājakulaṃ gacchāma iti tair api gulmakarakṣibhiḥ prabhātasamaye <lb n="3"/> saha tair aparai rājakulam ānīyata | tata āsthānīsamaye daṇḍikena saha sarve te <lb n="4"/> pratīhāreṇādarśamukha... </p>
       </div>
       <div n="32. siṃhajātakam">
-        <lg xml:id="p383_l2" n="383,2">
+        <pb n="383"/><lg xml:id="p383_l2" n="383,2">
           <l>tṛṇam api rakṣanti budhā<caesura/><lb n="3"/> yatnena mahīyasānyanikṣiptam |<lb n="4"/></l>
           <l>prajñāguravaḥ kiṃ punar<caesura/><lb n="5"/> aśrāntāḥ prāṇinikṣepam || 32.1 ||<lb n="6"/></l>
         </lg>
@@ -6770,10 +6770,10 @@
           <l>yas tena dharmanikṣepo nikṣiptaḥ sādhu tāyinā |<lb n="4"/></l>
           <l>pālanīyaḥ sa yuṣmābhir atyantaṃ sukham icchubhiḥ || 32.101 ||<lb n="5"/></l>
         </lg>
-        <p xml:id="p403_l5" n="403,5">siṃhajātakaṃ dvitīyam || <pb n="404"/><pb n="405"/></p>
+        <p xml:id="p403_l5" n="403,5">siṃhajātakaṃ dvitīyam || </p>
       </div>
       <div n="33. śakrajātakam">
-        <lg xml:id="p405_l2" n="405,2">
+        <pb n="405"/><lg xml:id="p405_l2" n="405,2">
           <l>indratvam api garīyaḥ<caesura/><lb n="3"/> pramādapadam ūrjitāś ciram avāpya |<lb n="4"/></l>
           <l>karuṇāviśuddhamanasaḥ<caesura/><lb n="5"/> parahitayatnaṃ na muñcanti || 33.1 ||<lb n="6"/></l>
         </lg>
@@ -7020,10 +7020,10 @@
           </lg>
         </lg>
         <p xml:id="p416_l9" n="416,9">atha kramāt tasmin dviradavare yūtham anuprāpte sa munir uṭajaṃ praviśya dhyānaparāyaṇo <lb n="10"/> babhūva || tad evaṃ tena bhagavatā sarvasyāṃ jātau vartamānena kadācid api parārthaḥ <lb n="11"/> śithilatāṃ na nīta iti vicintya taddharmānuvartibhir bhavitavyam iti || <lb n="12"/></p>
-        <p xml:id="p416_l12" n="416,12">śakrajātakaṃ tṛtīyam || <pb n="417"/></p>
+        <p xml:id="p416_l12" n="416,12">śakrajātakaṃ tṛtīyam || </p>
       </div>
       <div n="34. śyenakajātakam">
-        <lg xml:id="p417_l2" n="417,2">
+        <pb n="417"/><lg xml:id="p417_l2" n="417,2">
           <l>lokasya viṣayapaṅke<caesura/><lb n="3"/> paṅka iva duruttare nimagnasya |<lb n="4"/></l>
           <l>uddharaṇāya yatante<caesura/><lb n="5"/> dhīrāḥ prajñoditopāyāḥ || 34.1 ||<lb n="6"/></l>
         </lg>
@@ -7364,10 +7364,10 @@
             <l>niḥśreyasāya bhūyāsur bhavantaḥ sthirabhaktayaḥ || 34.74 ||<lb n="19"/></l>
           </lg>
         </lg>
-        <p xml:id="p431_l19" n="431,19">śyenakajātakaṃ caturtham || <pb n="432"/><pb n="433"/></p>
+        <p xml:id="p431_l19" n="431,19">śyenakajātakaṃ caturtham || </p>
       </div>
       <div n="35. sarvārthasiddhajātakam">
-        <lg xml:id="p433_l2" n="433,2">
+        <pb n="433"/><lg xml:id="p433_l2" n="433,2">
           <l>vijahati divyam api sukhaṃ<caesura/><lb n="3"/> tribhuvanahitakāmyayā mahātmānaḥ |<lb n="4"/></l>
           <l>paraduḥkhaṃ hi garīyo<caesura/><lb n="5"/> duḥkhayati dayāvatāṃ cetaḥ || 35.1 ||<lb n="6"/></l>
         </lg>
