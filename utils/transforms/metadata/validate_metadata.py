@@ -40,30 +40,37 @@ def _check_edition_pdfs(filename, record):
     return warnings
 
 
-def _expected_file_size_kb(txt_path):
-    """Size of a file on disk in KB (1 KB = 1024 bytes), rounded to the nearest whole KB."""
-    return int(txt_path.stat().st_size / 1024 + 0.5)
+def _txt_files_for(stem):
+    """
+    The project-edition txt files that make up one text: the main txt and, for
+    dramas, its chāyā companion in the chaya/ subfolder, if there is one.
+    """
+    main = _TXT_DIR / f"{stem}.txt"
+    chaya = _TXT_DIR / "chaya" / f"{stem}.txt"
+    return main, [p for p in (main, chaya) if p.is_file()]
 
 
 def _check_file_size(filename, record):
     """
     "File Size (KB)" must match the project-edition txt on disk.
 
-    The txt is texts/project_editions/txt/<record Filename>.txt. Its size in
-    bytes is divided by 1024 and rounded to the nearest whole number, and that
-    must equal the metadata value exactly. The error gives the expected value
-    so it can be copied into the .md file.
+    The txt is texts/project_editions/txt/<record Filename>.txt, plus
+    texts/project_editions/txt/chaya/<record Filename>.txt where a chāyā file
+    exists. Their sizes in bytes are added, divided by 1024 and rounded to the
+    nearest whole number, and that must equal the metadata value exactly. The
+    error gives the expected value so it can be copied into the .md file.
     """
     warnings = []
-    txt_path = _TXT_DIR / f"{record.get('Filename', '')}.txt"
-    if not txt_path.is_file():
+    main, files = _txt_files_for(record.get("Filename", ""))
+    if not main.is_file():
         warnings.append(
             f"{filename}: no project-edition txt found at "
-            f"{txt_path.relative_to(_PROJECT_ROOT)}, so File Size (KB) can't be checked"
+            f"{main.relative_to(_PROJECT_ROOT)}, so File Size (KB) can't be checked"
         )
         return warnings
 
-    expected = _expected_file_size_kb(txt_path)
+    total_bytes = sum(p.stat().st_size for p in files)
+    expected = int(total_bytes / 1024 + 0.5)
     raw = record.get("File Size (KB)", "")
     try:
         actual = float(raw)
@@ -75,9 +82,10 @@ def _check_file_size(filename, record):
         return warnings
 
     if actual != expected:
+        parts = " + chāyā" if len(files) > 1 else ""
         warnings.append(
-            f"{filename}: File Size (KB) says {raw}, but the txt on disk is "
-            f"{expected} KB ({txt_path.stat().st_size:,} bytes); update it to {expected}"
+            f"{filename}: File Size (KB) says {raw}, but the txt{parts} on disk is "
+            f"{expected} KB ({total_bytes:,} bytes); update it to {expected}"
         )
     return warnings
 
