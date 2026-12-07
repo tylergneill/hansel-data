@@ -22,6 +22,45 @@ def _is_condensed_lg(lg_element):
     return False
 
 
+# A section title may hold a part that is not Sanskrit and must not be
+# transliterated, written in angle brackets: {0. <prologue>} in the txt,
+# <div n="0. &lt;prologue&gt;"> in the XML. In the HTML that part becomes
+# <span lang="en">, which the app's transliteration skips; the brackets
+# themselves are never shown.
+UNTRANSLITERATED_IN_TITLE_RE = re.compile(r"<([^<>]*)>")
+
+
+def _plain_section_title(n):
+    """The section title as shown in the TOC: brackets dropped, text kept."""
+    return UNTRANSLITERATED_IN_TITLE_RE.sub(r"\1", n)
+
+
+def _section_id(n):
+    """The HTML id of a section's heading, also used by the TOC links."""
+    return _plain_section_title(n).replace(" ", "_")
+
+
+def _fill_section_heading(h1, n):
+    """Write "§ <title>" into h1, with each <...> part as a <span lang="en">."""
+    h1.text = "§ "
+    last = None
+    pos = 0
+    for m in UNTRANSLITERATED_IN_TITLE_RE.finditer(n):
+        before = n[pos:m.start()]
+        if last is None:
+            h1.text += before
+        else:
+            last.tail = before
+        last = etree.SubElement(h1, "span", lang="en")
+        last.text = m.group(1)
+        pos = m.end()
+    rest = n[pos:]
+    if last is None:
+        h1.text += rest
+    else:
+        last.tail = rest
+
+
 class HtmlConverter:
     """Convert TEI XML to HTML.
 
@@ -960,7 +999,8 @@ class HtmlConverter:
                             start_page = first_pb.get('n')
 
                 self.toc_data.append(
-                    {'name': section_name, 'page': start_page, 'id': f'{section_name.replace(" ", "_")}'})
+                    {'name': _plain_section_title(section_name), 'page': start_page,
+                     'id': _section_id(section_name)})
 
             metadata_md_path = Path(__file__).resolve().parents[3] / 'metadata' / 'markdown' / f'{text_base_name}.md'
 
@@ -1061,8 +1101,8 @@ class HtmlConverter:
         for section in root.xpath('//body/div[@n]'):
             section_name = section.get('n')
             if section_name:
-                h1 = etree.SubElement(content_div, "h1", id=section_name.replace(" ", "_"))
-                h1.text = f"§ {section_name}"
+                h1 = etree.SubElement(content_div, "h1", id=_section_id(section_name))
+                _fill_section_heading(h1, section_name)
 
             # Collect lg elements for this section to wrap in a <ul class="verses">
             # We use a "current verses_ul" that gets created on first lg and closed on non-lg
