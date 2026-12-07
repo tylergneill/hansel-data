@@ -50,27 +50,43 @@ def _txt_files_for(stem):
     return main, [p for p in (main, chaya) if p.is_file()]
 
 
+def expected_file_size_kb(stem):
+    """
+    What "File Size (KB)" should say for the text with this filename stem.
+
+    The txt is texts/project_editions/txt/<stem>.txt, plus
+    texts/project_editions/txt/chaya/<stem>.txt where a chāyā file exists.
+    Their sizes in bytes are added, divided by 1000 (decimal KB, as macOS
+    Finder reports it) and rounded half up to the nearest whole number.
+
+    Returns (kb, total_bytes, includes_chaya), or None if there is no main txt.
+    Also used by redo_file_sizes.py, so the check and the fix always agree.
+    """
+    main, files = _txt_files_for(stem)
+    if not main.is_file():
+        return None
+    total_bytes = sum(p.stat().st_size for p in files)
+    return int(total_bytes / 1000 + 0.5), total_bytes, len(files) > 1
+
+
 def _check_file_size(filename, record):
     """
-    "File Size (KB)" must match the project-edition txt on disk.
-
-    The txt is texts/project_editions/txt/<record Filename>.txt, plus
-    texts/project_editions/txt/chaya/<record Filename>.txt where a chāyā file
-    exists. Their sizes in bytes are added, divided by 1000 (decimal KB, as
-    macOS Finder reports it) and rounded half up to the nearest whole number, and that must equal the metadata value exactly. The
-    error gives the expected value so it can be copied into the .md file.
+    "File Size (KB)" must equal expected_file_size_kb() for the text's txt on
+    disk. The error gives the expected value; `make regen REDO_FILESIZES=1`
+    writes it into the .md files.
     """
     warnings = []
-    main, files = _txt_files_for(record.get("Filename", ""))
-    if not main.is_file():
+    stem = record.get("Filename", "")
+    result = expected_file_size_kb(stem)
+    if result is None:
         warnings.append(
             f"{filename}: no project-edition txt found at "
-            f"{main.relative_to(_PROJECT_ROOT)}, so File Size (KB) can't be checked"
+            f"{(_TXT_DIR / (stem + '.txt')).relative_to(_PROJECT_ROOT)}, "
+            f"so File Size (KB) can't be checked"
         )
         return warnings
 
-    total_bytes = sum(p.stat().st_size for p in files)
-    expected = int(total_bytes / 1000 + 0.5)
+    expected, total_bytes, includes_chaya = result
     raw = record.get("File Size (KB)", "")
     try:
         actual = float(raw)
@@ -82,10 +98,11 @@ def _check_file_size(filename, record):
         return warnings
 
     if actual != expected:
-        parts = " + chāyā" if len(files) > 1 else ""
+        parts = " + chāyā" if includes_chaya else ""
         warnings.append(
-            f"{filename}: File Size (KB) says {raw}, but the txt{parts} on disk is "
-            f"{expected} KB ({total_bytes:,} bytes); update it to {expected}"
+            f"{filename}: File Size (KB) says {raw} but the txt{parts} on disk is "
+            f"{expected} KB ({total_bytes:,} bytes); update it to {expected} "
+            f"(or run make regen REDO_FILESIZES=1)"
         )
     return warnings
 

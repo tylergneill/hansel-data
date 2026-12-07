@@ -1,3 +1,6 @@
+# Regenerate metadata, XML and HTML from the txt and .md files.
+# Add REDO_FILESIZES=1 to first rewrite File Size (KB) in every .md file to
+# match the txt on disk:  make regen REDO_FILESIZES=1
 regen:
 	python utils/transforms/regenerate_all.py --xml
 
