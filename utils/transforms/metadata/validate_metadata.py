@@ -56,8 +56,8 @@ def _check_file_size(filename, record):
 
     The txt is texts/project_editions/txt/<record Filename>.txt, plus
     texts/project_editions/txt/chaya/<record Filename>.txt where a chāyā file
-    exists. Their sizes in bytes are added, divided by 1024 and rounded to the
-    nearest whole number, and that must equal the metadata value exactly. The
+    exists. Their sizes in bytes are added, divided by 1000 (decimal KB, as
+    macOS Finder reports it) and rounded half up to the nearest whole number, and that must equal the metadata value exactly. The
     error gives the expected value so it can be copied into the .md file.
     """
     warnings = []
@@ -70,7 +70,7 @@ def _check_file_size(filename, record):
         return warnings
 
     total_bytes = sum(p.stat().st_size for p in files)
-    expected = int(total_bytes / 1024 + 0.5)
+    expected = int(total_bytes / 1000 + 0.5)
     raw = record.get("File Size (KB)", "")
     try:
         actual = float(raw)
