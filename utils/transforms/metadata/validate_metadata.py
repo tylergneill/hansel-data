@@ -4,8 +4,8 @@ Validation checks for parsed metadata records.
 Each check function takes (filename, record) and returns a list of warning
 strings (empty list = no issues). jsonify_metadata.py prints every problem
 it finds and then exits with an error, so any problem halts the pipeline.
-Hidden texts get only the checks in _HIDDEN_CHECKS (currently File Size),
-so they are already right when unhidden.
+Hidden texts get only the checks in _HIDDEN_CHECKS (File Size and Pandit ID
+headings), so they are already right when unhidden.
 """
 
 import re
@@ -108,15 +108,92 @@ def _check_file_size(filename, record):
     return warnings
 
 
+# "Pandit Work ID", "Pandit Author IDs", "Pandit Attributed Author ID", etc.
+_PANDIT_HEADING = re.compile(r"^Pandit (Work|Author|Attributed Author) IDs?$")
+
+
+def pandit_ids(value):
+    """
+    The Pandit IDs under one heading, as a list of strings. jsonify gives a
+    list when every line is a bullet and a string otherwise; a string may hold
+    several IDs separated by commas or whitespace.
+    """
+    if isinstance(value, list):
+        return [v.strip() for v in value if v.strip()]
+    return [v for v in re.split(r"[,\s]+", str(value)) if v]
+
+
+def _check_pandit_id_headings(filename, record):
+    """
+    Each Pandit ID heading's number must match how many IDs it holds:
+    one ID -> "Pandit Work ID" / "Pandit Author ID" / "Pandit Attributed Author ID",
+    more than one -> the same with "IDs". The heading passes through as written
+    to the JSON key, the HTML and the app, so it has to be right here.
+
+    A Pandit author heading must also agree with the text's own author heading
+    on "Attributed": "Attributed Author" goes with "Pandit Attributed Author
+    ID(s)", "Author"/"Authors" with "Pandit Author ID(s)".
+    """
+    warnings = []
+    seen_kinds = {}
+    for heading, value in record.items():
+        if not heading.startswith("Pandit ") or " ID" not in heading:
+            continue
+        m = _PANDIT_HEADING.match(heading)
+        if not m:
+            warnings.append(
+                f"{filename}: unknown Pandit heading {heading!r}; use Pandit "
+                f"Work/Author/Attributed Author ID (one ID) or IDs (several)"
+            )
+            continue
+        kind = m.group(1)
+        seen_kinds.setdefault(kind, []).append(heading)
+        ids = pandit_ids(value)
+        if not ids:
+            warnings.append(f"{filename}: {heading!r} has no ID under it")
+            continue
+        right = f"Pandit {kind} ID" + ("s" if len(ids) > 1 else "")
+        if heading != right:
+            n = f"{len(ids)} ID" + ("s" if len(ids) > 1 else "")
+            warnings.append(
+                f"{filename}: {heading!r} has {n} ({', '.join(ids)}); "
+                f"rename the heading to {right!r}"
+            )
+
+    for kind, headings in seen_kinds.items():
+        if len(headings) > 1:
+            warnings.append(
+                f"{filename}: both {' and '.join(repr(h) for h in headings)}; "
+                f"keep one heading with all the IDs under it"
+            )
+
+    attributed = any(h.startswith("Attributed Author") for h in record)
+    plain = any(h in ("Author", "Authors") for h in record)
+    if "Attributed Author" in seen_kinds and plain and not attributed:
+        warnings.append(
+            f"{filename}: Pandit heading says Attributed Author but the text's "
+            f"author heading is Author/Authors; make them agree"
+        )
+    if "Author" in seen_kinds and attributed and not plain:
+        warnings.append(
+            f"{filename}: the text's author heading is Attributed Author but the "
+            f"Pandit heading is {seen_kinds['Author'][0]!r}; use "
+            f"'Pandit Attributed Author ID' (or IDs)"
+        )
+    return warnings
+
+
 _CHECKS = [
     _check_edition_pdfs,
     _check_file_size,
+    _check_pandit_id_headings,
 ]
 
 
 # checks that also apply to hidden texts
 _HIDDEN_CHECKS = [
     _check_file_size,
+    _check_pandit_id_headings,
 ]
 
 
