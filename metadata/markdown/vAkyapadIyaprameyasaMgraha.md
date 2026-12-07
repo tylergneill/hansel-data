@@ -32,7 +32,7 @@ Rau 1981
 
 # File Size (KB)
 
-94
+95
 
 # Structure
 
@@ -53,11 +53,11 @@ Personal collection of Charles Li.
 
 # Source File License
 
-CC BY-SA 4.0
+CC BY-NC-SA 4.0
 
 # HANSEL License
 
-CC BY-SA 4.0
+CC BY-NC-SA 4.0
 
 # Contributors
 
