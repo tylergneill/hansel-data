@@ -132,6 +132,7 @@ def main(folder: str):
         # filename listed under the top-level "hidden" key so the app can skip its files.
         if str(record.get('Hidden', '')).strip().lower() == 'true':
             hidden.append(record['Filename'])
+            all_warnings.extend(validate_record(md.name, record, hidden=True))
             continue
         translit_key = T.transliterate(md.stem)
         consolidated[translit_key] = record

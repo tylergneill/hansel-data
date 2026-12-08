@@ -10,7 +10,7 @@
 
 Kumārila Bhaṭṭa
 
-# Pandit Author IDs
+# Pandit Author ID
 
 85206
 
@@ -48,7 +48,7 @@ Dvārikādāsa Śāstrī 1978
 
 # File Size (KB)
 
-457
+461
 
 # Structure
 

@@ -10,7 +10,7 @@ Lines that do not count toward the line number: blank lines, page/angle markers
 markers unless --count-structural is passed.
 
 Example:
-    python add_line_numbers.py -i input.txt -o output.txt
+    python fill_location_markers.py -i input.txt -o output.txt
 """
 import re
 import argparse

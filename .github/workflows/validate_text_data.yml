@@ -64,7 +64,7 @@ jobs:
         pip install -r requirements.txt
 
     - name: Validate XML against the HANSEL schema
-      run: make validate JING=pyjing SAXON="python saxon_cli.py"
+      run: make validate-xml JING=pyjing SAXON="python saxon_cli.py"
 
     - name: Cross-check XML against TEI tei_all
       run: make validate-tei-all JING=pyjing

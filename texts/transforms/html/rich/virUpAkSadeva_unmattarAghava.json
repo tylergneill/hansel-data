@@ -76,7 +76,7 @@
         {
             "type": "field",
             "label": "File Size (KB)",
-            "inline_text": "30",
+            "inline_text": "32",
             "content_html": ""
         },
         {

@@ -10,7 +10,7 @@ Ratnāvalī
 
 Nāgārjuna
 
-# Pandit Author IDs
+# Pandit Author ID
 
 85097
 
@@ -45,7 +45,7 @@ Phur Tsham 2024
 
 # File Size (KB)
 
-68
+71
 
 # Structure
 

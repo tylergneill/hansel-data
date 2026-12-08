@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """
 Runs all metadata processing scripts.
+0. Only with REDO_FILESIZES=1 in the environment (e.g. `make regen
+   REDO_FILESIZES=1`): rewrites File Size (KB) in the .md files to match the
+   txt on disk.
 1. Renders Markdown to HTML.
 2. Consolidates Markdown metadata to JSON.
 3. Updates the data version.
@@ -24,6 +27,7 @@ def main():
     update_version_script = project_root / 'utils' / 'transforms' / 'metadata' / 'update_version.py'
     convert_script = project_root / 'utils' / 'transforms' / 'metadata' / 'convert_md_to_html.py'
     jsonify_script = project_root / 'utils' / 'transforms' / 'metadata' / 'jsonify_metadata.py'
+    redo_file_sizes_script = project_root / 'utils' / 'transforms' / 'metadata' / 'redo_file_sizes.py'
 
     # 1. Clean output directories
     print("--- Cleaning output directories ---")
@@ -40,6 +44,13 @@ def main():
     print("--- Cleaning complete ---\n")
 
     try:
+        # 1b. Optionally rewrite File Size (KB) to match the txt on disk,
+        # before anything reads the .md files
+        if os.environ.get('REDO_FILESIZES') == '1':
+            print("--- Redoing File Size (KB) from the txt on disk ---")
+            subprocess.run(['python', str(redo_file_sizes_script)], check=True)
+            print("")
+
         # 2. Update data version
         print("--- Updating data version ---")
         subprocess.run(['python', str(update_version_script)], check=True)

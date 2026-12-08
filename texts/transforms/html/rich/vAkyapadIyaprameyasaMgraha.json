@@ -223,7 +223,7 @@
         {
             "type": "field",
             "label": "File Size (KB)",
-            "inline_text": "94",
+            "inline_text": "95",
             "content_html": ""
         },
         {
@@ -253,13 +253,13 @@
         {
             "type": "field",
             "label": "Source File License",
-            "inline_text": "CC BY-SA 4.0",
+            "inline_text": "CC BY-NC-SA 4.0",
             "content_html": ""
         },
         {
             "type": "field",
             "label": "HANSEL License",
-            "inline_text": "CC BY-SA 4.0",
+            "inline_text": "CC BY-NC-SA 4.0",
             "content_html": ""
         },
         {

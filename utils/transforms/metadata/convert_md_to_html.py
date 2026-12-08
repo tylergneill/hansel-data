@@ -26,9 +26,14 @@ FIELDS_TO_KEEP = [
     'Source File Link',
     'Source File License',
     'HANSEL License',
+    # Pandit headings are singular for one ID, plural for several
+    # (validate_metadata.py enforces this); keep both forms of each.
     'Pandit Work ID',
+    'Pandit Work IDs',
+    'Pandit Author ID',
     'Pandit Author IDs',
     'Pandit Attributed Author ID',
+    'Pandit Attributed Author IDs',
     # 'PDF Page Offset',
     'Extent',
     'File Size (KB)',

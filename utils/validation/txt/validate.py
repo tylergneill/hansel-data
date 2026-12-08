@@ -30,11 +30,14 @@ def validate_structure(structured_content):
     Rules enforced:
     - ERRORS (will cause validation to fail):
       - At least one document identifier `[...]` must exist.
-      - At least one group identifier `{...}` must exist.
       - `[...]` and `{...}` must not be empty or contain only whitespace.
       - `[...]` must not contain `{...}` or `<...>`. 
-      - `{...}` must not contain `[...]` or `<...>`. 
+      - `{...}` must not contain `[...]`, and may contain `<...>` only as
+        complete pairs marking a part that is not transliterated, e.g.
+        `{0. <prologue>}`.
       - `<...>` must not contain `[...]` or `{...}`.
+    - Group identifiers `{...}` are optional: a text without sections is
+      wrapped in one unnamed section when converted to XML.
     - WARNINGS (will be flagged but will not cause failure):
       - `(...)` should not contain any other bracket characters.
 
@@ -72,12 +75,13 @@ def validate_structure(structured_content):
             valid = False
             errors.append(f"Invalid brackets {{}}, <> found within document identifier: {s}")
 
-    # Check {...}
+    # Check {...}: drop complete <...> pairs (untransliterated parts of the
+    # title) first, then nothing bracket-like may remain.
     for c in all_curlies:
-        inner = c[1:-1]
-        if any(c in inner for c in '[]<>'):
+        inner = re.sub(r'<[^<>\[\]{}]*>', '', c[1:-1])
+        if any(ch in inner for ch in '[]<>'):
             valid = False
-            errors.append(f"Invalid brackets [], <> found within group identifier: {c}")
+            errors.append(f"Invalid brackets [] or unpaired <> found within group identifier: {c}")
 
     # Check <...>
     # Notes may contain any content, including other bracket types.
@@ -95,10 +99,6 @@ def validate_structure(structured_content):
         valid = False
         errors.append("No document identifier ([...]) found.")
     
-    if not all_curlies:
-        valid = False
-        errors.append("No group identifier ({...}) found.")
-        
     # 2. Emptiness Check
     for s in all_squares:
         if not s[1:-1].strip():

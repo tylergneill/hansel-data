@@ -41,7 +41,7 @@ Durgāprasād and Parab 1899
 
 # File Size (KB)
 
-25
+27
 
 # Structure
 

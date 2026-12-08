@@ -48,7 +48,7 @@ Krishnamacharya 1946
 
 # File Size (KB)
 
-30
+32
 
 # Structure
 
