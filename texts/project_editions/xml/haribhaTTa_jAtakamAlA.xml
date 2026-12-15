@@ -1513,7 +1513,7 @@
         <lg type="group" n="117,12" xml:id="p117_l12">
           <lg>
             <l>yad yad bhavapaṭamadhye<caesura/><lb n="13"/> rūpaṃ saṃskāraśilpibhiḥ kriyate |<lb n="14"/></l>
-            <l>unmārṣṭi tat tad eṣā<caesura/><lb n="15"/> kruddhevānityatā capalā || 7.13 ||<lb n="16"/></l>
+            <l>unmārṣṭi tat tad eṣā<caesura/><lb n="15"/> kruddhevānityatā<supplied> </supplied>capalā || 7.13 ||<lb n="16"/></l>
           </lg>
           <lg>
             <l>adhyāsitaṃ sukṛtibhiḥ kāmadveṣaparāṅmukhaiḥ |<lb n="17"/></l>
@@ -4410,7 +4410,7 @@
             <l>prajñāspadaṃ daśabalatvam avāpya tena<caesura/><lb n="10"/> bhūyāsam asya jagato bhavabhaṅgahetuḥ || 24.31 ||<lb n="11"/></l>
           </lg>
         </lg>
-        <p xml:id="p279_l11" n="279,11">atha sa pratyekabuddhaḥ tasya brāhmaṇasya buddhatvāya praṇidhim ākarṇya pramuditamanā<lb n="12" break="no"/>s tatraivāntaradhīyata | bodhisattvo 'pi ca mahāntam iva lābham adhigamya <lb n="13"/></p>
+        <p xml:id="p279_l11" n="279,11">atha sa pratyekabuddhaḥ tasya brāh<del>a</del>maṇasya buddhatvāya praṇidhim ākarṇya pramuditamanā<lb n="12" break="no"/>s tatraivāntaradhīyata | bodhisattvo 'pi ca mahāntam iva lābham adhigamya <lb n="13"/></p>
         <lg xml:id="p279_l13" n="279,13">
           <l>pratyekabuddhapadapāṃsum asau niveśya<caesura/><lb n="14"/> mūrdhni prasādasamudīritaromakūpaḥ |<lb n="15"/></l>
           <l>āttauṣadhir malayaśailavanāntarālāl<caesura/><lb n="16"/> lokasya rogam apanetum agāj janāntam || 24.32 ||<lb n="17"/></l>
@@ -5336,7 +5336,10 @@
         <p xml:id="p326_l9" n="326,9">tad idaṃ cihnam ālokyāham āryaputreṇa bhaginīmadhyāvasthitāvadhāryeti | sā ca preṣyā <lb n="10"/> bodhisattvāya tathā nyavedayat | atha sudhanaḥ pratītamanāḥ kinnarādhipatisamā<lb n="11" break="no"/>hūtas tatsamīpam āgamya tāḥ samavayorūpālaṃkārās taḍita ivāvabhāsamānāḥ kinna<lb n="12" break="no"/>rīr apaśyat | atha drumas tam uvāca | kumāra yātra bhavato jāyā tāṃ gṛhāṇeti | <lb n="13"/></p>
         <lg xml:id="p326_l13" n="326,13">
           <l>vyaktīkṛtāṃ pādayugena so 'tha<caesura/><lb n="14"/> prakāśabhāsvaccalanūpureṇa |<lb n="15"/></l>
-          <l>jagrāha bhūmau vinibaddhadṛṣṭiṃ<caesura/><lb n="16"/> manoharāṃ hrītamukhīṃ karāgre || 25.222 ||<lb n="17"/></l>
+          <l>jagrāha bhūm<choice>
+              <sic>ai</sic>
+              <corr>au</corr>
+            </choice> vinibaddhadṛṣṭiṃ<caesura/><lb n="16"/> manoharāṃ hrītamukhīṃ karāgre || 25.222 ||<lb n="17"/></l>
         </lg>
         <p xml:id="p326_l17" n="326,17">atha pratītahṛdayo drumaḥ sudhanam avocat | avighnenāyuṣmatā mamājñāḥ sarvāḥ <lb n="18"/> saṃpāditāḥ | tad iyaṃ te manoharā sahadharmacāriṇī pratigṛhyatām | api ca <lb n="19"/></p>
         <lg xml:id="p326_l19" n="326,19">
