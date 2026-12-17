@@ -306,14 +306,42 @@
         },
         {
             "type": "corrections",
-            "count": 20,
+            "count": 24,
             "rows": [
+                {
+                    "sic": "",
+                    "corr": " ",
+                    "page": "117",
+                    "line": "15",
+                    "coord_id": "117_12"
+                },
                 {
                     "sic": "ṇda",
                     "corr": "ṇḍa",
                     "page": "226",
                     "line": "9",
                     "coord_id": "226_6"
+                },
+                {
+                    "sic": "a",
+                    "corr": "",
+                    "page": "279",
+                    "line": "11",
+                    "coord_id": "279_11"
+                },
+                {
+                    "sic": "ṇdu",
+                    "corr": "ṇḍu",
+                    "page": "281",
+                    "line": "12",
+                    "coord_id": "281_11"
+                },
+                {
+                    "sic": "ai",
+                    "corr": "au",
+                    "page": "326",
+                    "line": "15",
+                    "coord_id": "326_13"
                 },
                 {
                     "sic": "",

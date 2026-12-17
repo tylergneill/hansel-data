@@ -4426,7 +4426,10 @@
         <p xml:id="p281_l6" n="281,6">tadyathānuśrūyate | trivargopacayapravṛttajanapade tadabhivṛddhiparituṣṭavarṇāśrame śramaṇa<lb n="7" break="no"/>brāhmaṇajanācārapavitre sadāsubhikṣapramuditagrāmadevakulābhyantarapravṛttanartakāva<lb n="8" break="no"/>lokanasādhuvādamukharagrāmyajane hastināpure nagaravare mahādhano dhano nāma rājā <lb n="9"/> babhūva | tasya ca rājñaḥ putrārthaṃ vividhadevatopayācanaparasya kadācid devyāḥ kukṣau <lb n="10"/> bodhisattvaḥ samudapādi | <lb n="11"/></p>
         <lg type="group" n="281,11" xml:id="p281_l11">
           <lg>
-            <l>yathā yathā garbhapariśramālasā<caesura/><lb n="12"/> babhūva sā pāṇdumanoharānanā |<lb n="13"/></l>
+            <l>yathā yathā garbhapariśramālasā<caesura/><lb n="12"/> babhūva sā pā<choice>
+                <sic>ṇdu</sic>
+                <corr>ṇḍu</corr>
+              </choice>manoharānanā |<lb n="13"/></l>
             <l>tathā tathā tām avalokayan nṛpaḥ<caesura/><lb n="14"/> samutsukatvaṃ sutarām upāyayau || 25.2 ||<lb n="15"/></l>
           </lg>
           <lg>
